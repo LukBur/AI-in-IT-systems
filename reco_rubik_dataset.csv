@@ -1,0 +1,2149 @@
+scramble,time_sec,raw_reconstruction
+U R L' F' R2 B U2 R F L2 D' B2 R2 F2 R2 U F2 R2 L2 F2 U,3.84,"
+x2 y // inspection
+R U' F D U D R D' // xcross
+y' U L' U' L U R U' R' // 2nd pair
+U R' U' R U L' U L // 3rd pair
+R' U' R // 4th pair
+U' R U R' U R U2' R' F R U R' U' F' // OLL
+L' U' L F L' U' L U L F' L2' U L U2' // PLL
+"
+B' D F2 R2 U L D' B' U' F2 B2 U2 L D2 R F2 L F2 R' B2,4.69,"
+x2 // inspection
+R' U' F U' R' U D' R' U' R' // xcross
+y' U' R U R' // 2nd pair
+U' D L' U L D' U L' U' U L D L' U' L D' // 3rd pair
+U2' L' U L U2' L' U L // 4th pair
+U R U R' U R U2' R' F R U R' U' F' // OLL(CP)
+U' R2' U R U R' U' R3 U' R' U R' U // EPLL
+"
+R2 D B2 D2 R2 F2 D F2 L2 U' R2 U L B' R' F2 U' R' D2 B2 R,5.43,"
+y2 // inspection
+L' F' L2 R D' R' // cross
+F' L F L' // 1st pair
+R' F R F' U' L U' L' // 2nd pair
+U2 R' U2' R U R' U' R // 3rd pair
+U R U2' R' y' U R' U' R // 4th pair
+U' r U R' U R U2' r' // OLL
+U U2 L' U' L F L' U' L U L F' L2' U L // PLL
+"
+L2 D' R F R B2 D L R2 F L2 F R2 L2 B L2 U2 R2 B L2 R,4.33,"
+z2 y // inspection
+F' R2' B R U D L R' F' R2 // xcross
+U R' // 2nd pair
+U' L' U2 L U2' U U' L' U2 L2 // 3rd pair
+U' L' // 4th pair
+L' L L' U' L U' L' U L U L F' L' F // OLL
+D' U' R U R' U' D R2 U' R U' R' U R' U R2 U // PLL
+"
+B' D B' R U L D2 B2 U' B U R2 U' F2 R2 F2 R2 U F2 L2 D,4.48,"
+x // inspection
+r' U' F r2 F U' R' U R U' D' // xcross
+R' F R F' R U' R' // 2nd pair
+U2' L' U L x' U L' U' r // 3rd pair
+U L' U' L // 4th pair
+U r U r' U R U' R' U R U' R' r U' r' // OLL(CP)
+U' M2' U2 M2' U M2' U2 M2' U // EPLL
+"
+F2 D' R' D2 R2 L2 D R U L2 F U2 B L2 B2 L2 D2 F' B2 U2 R2,3.91,"
+x' z2 // inspection
+D' r' U' L' D' U' L2 F' // xcross
+U L' U L2 U L' // 2nd pair
+U' R U' R' // 3rd pair
+y' R U' R' U R' F R F' // 4th pair
+U2' F R' F' R U R U' R' // OLL
+U x' R U' R' D R U R' D' R U R' D R U' R' D' F' // PLL
+"
+D L' U' F2 L' B' R' U' L' R2 U2 F2 B R2 F' R2 U2 B R2 D2,6.34,"
+x2 y // inspection
+D R r' D' r' D' R U' F R' // xcross
+U R U R' y R U' R' // 2nd pair
+y' U2' R U R' L' U L // 3rd pair
+U R' F F' F R F' U' R' F R F' // 4th pair
+U' U' R2 D r' U2 r D' R2' R U' E' u' R2' // COLL
+U R' U' R3 U' R' U R U R2' // EPLL
+"
+B U2 F' U' L U' D B R' F2 R U2 R2 D2 B2 D2 R2 D2 L' B2 F,3.96,"
+z2 y // inspection
+U' D B' L U L' U' D R // xcross
+U2' R U R' // 2nd pair
+L' U' L R' U R // 3rd pair
+y' U R U' R2' F R F' // 4th pair
+U2' r U R' U' r' R U R U' R' // OLL
+U D' R U R' U' D R2 U' R U' R' U R' U R2 U' // PLL
+"
+R F U L' B L' F2 R2 F' D2 F2 L2 B' L2 U2 B' D2 L' F',4.08,"
+D' U' B2 F L2 R' F R L' U L U' D // xxcross
+U' U U' U2 U2' L U2 L' U' L U L' // 3rd pair
+U R U' R' y U' L' U L // 4th pair
+U R' U2' R U R' U R // OLL(CP)
+U2' // AUF
+"
+B' L' U' D2 L' D R U' F L2 B2 D B2 U D B2 R2 B2 U L2 D2,3.97,"
+x' z2 // inspection
+U' r' U' B' R2 B' R' D // cross
+R' F R F' // 1st pair
+U L U L' // 2nd pair
+U' L' U L U' L' U' L // 3rd pair
+y U' R U2' R' U R U' R' // 4th pair
+U r' U2' R U R' U r // OLL
+R U' R U R' D R D' R U' D R2' U R2 D' R2' // PLL
+"
+R F2 B R' F D2 L' R2 U' L2 U' F2 B2 D B2 U2 F2 U2 L2 B' D',3.83,"
+x2 // inspection
+U' R' r' U' D r U D R2' D' // xcross
+L' U L R' U' R U R' U R // 2nd pair
+U' L' U L // 3rd pair
+U R U2' R' U R U' R' // 4th pair
+r' R2 U R' U R U2' R' U M' // OLL
+R U R' F' R U R' U' R' F R2 U' R' U' // PLL
+"
+U' R' D F L2 F L B U F2 L2 B2 D' B2 D B2 R2 D' B2 D,4.36,"
+x2 // inspection
+F' B R2' U' F R U' L U L' U' D' // xcross
+L U L' y' U L' U' L // 2nd pair
+R U R' U' R U R' // 3rd pair
+U R' U' R U' R' U R // 4th pair
+U' U2' r' U r2 U' r2' U' r2 U r' // OLL
+F R U' R' U' R U R' F' R U R' U' R' F R F' U' // PLL
+"
+U D' R F D' L U' D R' L2 D2 R2 U2 B D2 B R2 D2 R2 D2 B2,5.42,"
+z2 // inspection
+F R' U' F D' L' U L F R F' // xcross
+L U2 L' // 2nd pair
+y U' L' U l U' U M' U' R U R' // 3rd pair
+L' U' L U2' L' U L // 4th pair
+U' l U' l2' U l2 U l2' U' l2 // OLL
+x U R' U' R' F R2 U' R' U' R U R' F' U2 // PLL
+"
+D2 F2 B L F D F U' D' L D' B2 U2 R2 L2 U' R2 U' R2 B2 U,3.59,"
+y' // inspection
+U' D' R' U L F' L F // xcross
+U L U L' U' L U L' // 2nd pair
+U2' R U R2' U2' R // 3rd pair
+U2 R U2' R' U R U' R' // 4th pair
+U r U2' R' U' R U R' U' R U' r' // OLL
+U x R2' D2 R U R' D2 R U' R x' U' // PLL
+"
+F' U' B2 D R F' R U2 R D' R2 U' L2 B2 D2 B2 D F2 B2 R2 D',5.17,"
+z y' // inspection
+U' l' L2 F' R U R' U' D // xcross
+L U L2' U' L y D' U' R' U R D // 2nd pair
+U2 R U' R' y D U2 R R' U' R U R' U' D' // 3rd pair
+R U' R' // 4th pair
+U R U R' U' R' F R F' R U R' U' M' U R U' r' // OLL
+U R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U // PLL
+"
+L' F2 L2 B2 F2 U' R2 D F2 U R2 U2 F2 R' D B U R2 F' U' R',3.99,"
+x z' // inspection
+D2 r' R D R // cross
+U' R U R' // 1st pair
+L F' L' F // 2nd pair
+y R' U' R // 3rd pair
+U y' U R' U' R U' R' U R // 4th pair
+U2 F' r U R' U' r' F R // OLL
+U' D' U' R U R' U' D R2 U' R U' R' U R' U R2 // PLL
+"
+L D2 F2 L F D L F' L D2 B2 D' L2 D B2 U R2 U2 B2 U F2,5.55,"
+y2 // inspection
+U R R U R' D F R D // cross
+R U' R2' U' R // 1st pair
+U' R U R' R R' U R U' R' // 2nd pair
+y' L' U' L // 3rd pair
+R U R' U R U R' // 4th pair
+R U R' U R U2' R' // OLL
+U2' U' R' U' R U D' R2 U U' R U R' U U' R U' R' U R' U R U' R U' R2' D U2 // PLL
+"
+U B' D R' B U2 B' R' U' B2 U2 B' R2 B' U2 F D2 F' U2 F U2,4.97,"
+y // inspection
+L U R U' R' D R y' R' F R y' U R' F R // xcross
+U' R U' R' U' R U' R2' F R F' // 2nd pair
+R' U2' R U R' U2' R // 3rd pair
+y' U R U' R' U R' D' r U r' D R2 U R' // 4th pair
+U' r U R' U' r' F R F' // OLL
+U' x' R U' R D2 R' U R D2 R2' x U // PLL
+"
+L2 U' F U2 F' R' D2 F' D B2 L D2 B2 R D2 B2 U2 R2 D2 R,4.05,"
+x2 // inspection
+U L' D' U' L' R2' U R U2 R U2' R' F' // xxcross
+U' R U' R' U R U R' // 3rd pair
+y' U' L F' L' F // 4th pair
+U2 L' U' L U' L' U L U L F' L' F // OLL(CP)
+M' U M2' U M2' U M' U2 M2' U' // EPLL
+"
+B2 R' F2 D2 R' F2 R' B2 L' F2 D2 L' U L' F R U2 L' U R2,4.42,"
+z2 // inspection
+U D2 R' U R' L F D // xcross
+R U R' U' L U L' U' L U' L' // 2nd pair
+U R U' R' // 3rd pair
+U y' U R U' R2' F R F' // 4th pair
+U' R' U' R' F R F' R U' R' U2 R // OLL
+U' R U' R' U' R U R D R' U' R D' R' U2 R' // PLL
+"
+L' F R F' B U L2 D' R U2 R' B2 L2 F2 R' B2 L D2 F2 L2 F',4.7,"
+z2 // inspection
+R F' r2' D R U' D // cross
+R U' R' // 1st pair
+L' U' L2 U L' // 2nd pair
+U L' U' L R' U' R // 3rd pair
+U U' L' U2 L U' L F' L' F // 4th pair
+U F U R U2 R' U' R U2 R' U' F' // OLL
+U D' R2 U R' U R' U' R U' R2 D U' R' U R U // PLL
+"
+D L' D R L F' U' F L R2 F L2 B R2 F2 D2 F' D2 L2 F' U2,4.1,"
+x2 // inspection
+D' L F U L' U' L D' U R u' // xcross
+R' U' R L' U L // 2nd pair
+U2 R' U2' R2 U R' // 3rd pair
+y U2 U' R' F R F' // 4th pair
+U2' r U R' U R U2' r' // OLL
+D' R U R' U' D R2 U' R U' R' U R' U R2 U // PLL
+"
+F' U2 R U F' D L B U2 L' B2 L F2 R' F2 R' U2 R' B2 D2 B,6.58,"
+y2 // inspection
+D U R B' R2' U' D F' U R' U' R U D // xcross
+R U' R' // 2nd pair
+y R U2' R' U2 R U' R' // 3rd pair
+y' U L' U L U L' U' L // 4th pair
+U2' R' F R F' R' F R F' R U R' U' R U R' // OLL
+U' R2' F2 R U2 R U2' R' F R U R' U' R' F R2 U u // PLL
+"
+D' B2 U' B2 D2 F2 U L2 U' L2 U2 L2 R' B' F R2 U B2 R F2,6.23,"
+x2 y // inspection
+U R' D L' R2' F R // cross
+U' R' U R // 1st pair
+y' R' U' R // 2nd pair
+U L' U' L // 3rd pair
+U R U R' U R U' R' // 4th pair
+U r' U r r U' r2' U' r2 U r' // OLL
+U' U' D' R U R' D R2 U' U R' U' U R' U' R2 U' R U' R' U R' U R2 U2' // PLL
+"
+L' D F R F L2 F D2 R2 D F2 D' L2 F2 L2 U B2 D B U2,3.72,"
+R' U' D' R' F U' R' U R U L' // xxcross
+U' L' U2 L U L' U' L // 3rd pair
+y U2' L' U L U' L' U L2 // 4th pair
+U F' L F L' U' L' // OLL
+R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U // PLL
+"
+F B' R F2 U' L F R F L2 F2 D' R2 L2 F2 L2 U' L2 D2 R2 B2,3.9,"
+y // inspection
+U F' R B2 D2 U R D' F D // xxcross
+R' U R U' R U R2' U R // 3rd/4th pairs
+F R' F' R U R U' R' // OLL
+U' U' F R U' R' U' R U R' F' R U R' U' R' F R F' U // PLL
+"
+R2 F2 B' U' L' F B' R2 D2 L2 U R2 F2 L2 D' F2 B2 D L U2 F2,3.27,"
+y2 // inspection
+F r2 U2' L' U L D' U L' U' L2 F L' // xxcross
+U2 R' U2' R2 U R' // 3rd pair
+y R U R' U R U' R' // 4th pair
+U' L' U R U' L U R' // OLL
+R U R' U' R' F R2 U' R' U' R U R' F' // PLL
+"
+F U L D B U' D' B D' F2 U2 R2 D2 B R2 B' D2 B' L2 F' U2,5.03,"
+z2 y // inspection
+U' R' D R' D // cross
+U2 F' U' F // 1st pair
+U R' U2' R U' R' U R // 2nd pair
+U L' U L U L U L' // 3rd pair
+y' R U' R' U R U R' // 4th pair
+U R U R' U R U2' R' // OLL
+x R2' D D R U R' D2 R U' R // PLL
+"
+D2 B R' F2 U L D L' F L2 F2 U2 R2 L2 F' D2 F U2 B L2,18.45,"
+x' // inspection
+r2' U' D' x D' U' F R' U' R2' // xcross
+U' R // 2nd pair
+y' U R' U' R2 // 3rd pair
+U' R' // 4th pair
+L U F' L F L' U' L' // OLL
+R' U R U' R' F' U' F R U R' R U' U R' U' R U' f f' R R' f f' R R' S R f' U U' F R' R y F' L F l' U' U R' U' R r R U' R U R' U' R r U' R U R' U' R r R U' R U R' U' R r y z x y y x' y U' U' R' F R2 U' R' U' R' F R2 U' R' U' R U R' F' R U R' U' U R' U' D2 y F' y y R' F R L' y' R' U' R U' R2' F R U' F' U L' U' L U' L' U2 L U R U' R U R' D R D' R U' D R2' U R2 D' R2' U // PLL
+"
+L' D' L' F' D2 R U' L' U' L2 D2 B' R2 U2 B' R2 U2 B2 D2 B2 U',4.15,"
+x' // inspection
+l L' U L' B L R' U R U R' F R U' D // xcross
+R U' R' U2 R' U R // 2nd pair
+U R U' R' U2 U2' R U' R' U2 L' U' L // 3rd pair
+U R' F R F' R U' R' // 4th pair
+U R' U' F' U F R // OLL
+R U R' F' R U R' U' R' F R2 U' R' U' // PLL
+"
+F' L B2 U2 B2 L' B' U' R2 D F2 L2 B2 U2 R2 U2 D R2 L U,3.93,"
+x2 // inspection
+D B' F U2' R2 // xcross
+U2' R' L U' L' // 2nd pair
+U F' L F L' // 3rd pair
+U' R U R' // 4th pair
+U2' R U R' U' R' F R2 U R' U' F' // OLL
+U R U' R' U' R U R D R' U' R D' R' U2 R' U2' // PLL
+"
+F' D L' B R' B2 U F2 D' L' D2 F D2 F R2 U2 R2 D2 F' B' R2,5.74,"
+y' // inspection
+R2' B L2 U L' U' R' F R U R U' R' u // xxcross
+U' L' U2 L2 U L2' U L // 3rd pair
+U y' R' U R U' R' U' R // 4th pair
+U L' U' U U' L U' L' U2 L // OLL
+U2 R' U' R U D' R2 U R' U R U' R U' R2' D U' // PLL
+"
+B2 R2 D F2 D U R2 U L2 U' B2 L' F2 U B' R' D' L' U,4.54,"
+z2 y // inspection
+D U' R B' R' F' D2 U' R2' // xcross
+R U' R' // 2nd pair
+L' U L U' L' U L // 3rd pair
+U R' U' R y U' R U R' // 4th pair
+U' R' U' R' F R F' R' F R F' U R // OLL
+x' R R' F R U' R' D R U R' D' R U R' D R U' R' D' F' // PLL
+"
+B2 U' F D2 L B' R' U' R B2 R2 D B2 R2 B2 U D' F2 D F2,3.87,"
+x2 y // inspection
+L F2' D' L U L' R' F // xcross
+U R U' R2' U' R // 2nd pair
+U' R' F R2 // 3rd pair
+U R' U2' F' // 4th pair
+U R U R' U' R' F R2 U R' U' F' // OLL
+U R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R // PLL
+"
+R F2 R D L2 F2 U' B' L2 U' R2 U2 D R2 F2 B2 D F2 D' B2 F,3.97,"
+z2 y // inspection
+U' L' U L D' U' R' U R' // xcross
+D' U' R U R' U' D // 2nd pair
+y' R U R' U2 R U' R2' // 3rd pair
+U R U2 R' U' R // 4th pair
+U' U R' U' R' F R F' U R // OLL
+U x R2' D2 R U R' D2 R U' R x' U' // PLL
+"
+D R2 D' R2 D L2 D2 U' L2 U' F2 U2 R' F L2 B' L2 U2 F' R',3.79,"
+z2 y // inspection
+R2' U' R F R U' l U' l' // xcross
+U' L U L' // 2nd pair
+U' L' U L R' U R // 3rd pair
+U L' U2 L U L' U' L // 4th pair
+U' R U R' U R U2' R' U' R U R' U R U2' R' // OLL
+U R' U2' R U2' R' F R U R' U' R' F' R2 U // PLL
+"
+B R' F2 U L2 D' R2 D2 F2 U' B2 F2 R2 U2 R' D' F D U' F L2,4.45,"
+z2 y // inspection
+D' U' L F' U R' U2' R U L2' // xcross
+R U' R' L' U L // 2nd pair
+R U2' R' U R U R' // 3rd pair
+U' R' U R U R' U R U' R' U R // 4th pair
+U' R U U' U R' U R' F R F' U2' R' F R F' // OLL
+U L' U' L F L' U' L U L F' L2' U L U // PLL
+"
+U R L' F' R2 B U2 R F L2 D' B2 R2 F2 R2 U F2 R2 L2 F2 U,5.56,"
+x z // inspection
+R2' D2 r U2 L F' U2 L' U' D' // pseudo xcross
+R U R' // 2nd pair
+y' L' U L U' L' U' L R2' r2 U2' r2' R2 // 3rd pair/fix cross
+U2' y y' R U' R2' F R F' R U' R' // 4th pair/ZBLS
+R' U' R U' R' U2' R U' R' U2' R U R' U R U // ZBLL
+"
+B' D F2 R2 U L D' B' U' F2 B2 U2 L D2 R F2 L F2 R' B2,4.64,"
+x' z2 // inspection
+r' U R U r2' U r U' r' // cross
+R' U' R D' L U L' u // 1st/2nd pairs
+U2' R U R' U R U' R' // 3rd pair
+D D' U' D U' R U' R' U R U' R2' F R F' D' // 4th pair/ZBLS
+U2' R2' D' R U2 R' D R U2 R U' // ZBLL
+"
+R2 D B2 D2 R2 F2 D F2 L2 U' R2 U L B' R' F2 U' R' D2 B2 R,3.84,"
+z2 // inspection
+r' F U' x r2' R u' // cross
+U' L F' L' F // 1st pair
+R U R' // 2nd pair
+U' L U L' U L U' L' // 3rd pair
+y U' R' D' r U r' D R // 4th pair/ZBLS
+U R' D' R U R' D R2 U' R' U R U R' U' R U R' // ZBLL
+"
+L2 D' R F R B2 D L R2 F L2 F R2 L2 B L2 U2 R2 B L2 R,5.72,"
+x' // inspection
+r R2' F R' U D R U' R' F E' // xcross
+R' U' R // 2nd pair
+U' R' F R F' U U' L U2 L' // 3rd pair
+U' R U2' R' U r U' r' U' r U r' // 4th pair/ZBLS
+U L' R U R' U' L U R U R' U' R U' R' // ZBLL
+"
+B' D B' R U L D2 B2 U' B U R2 U' F2 R2 F2 R2 U F2 L2 D,5.11,"
+x2 // inspection
+D' r' D U x L2 U' R' U R u' // xcross
+U' R' U' R U' R U' R' // 2nd pair
+L F' L' F L' U L // 3rd pair
+y U' R' F R2 U R' U' F2 U' F // 4th pair/ZBLS
+U2 F' r U R' U' r' F R U2' // ZBLL
+"
+F2 D' R' D2 R2 L2 D R U L2 F U2 B L2 B2 L2 D2 F' B2 U2 R2,4.57,"
+x' z' // inspection
+r2' U r R' F' U2 F' D' L L' U U' L l' U l L2' // xcross
+U' L // 2nd pair
+y L' U' L // 3rd pair
+U2' F R U R' U' F' R U R' // 4th pair/ZBLS
+U2 R' U2' R U R' U' R F U' R' U' R U F' U' // ZBLL
+"
+D L' U' F2 L' B' R' U' L' R2 U2 F2 B R2 F' R2 U2 B R2 D2,3.85,"
+x' z2 // inspection
+U' r' D' R F R' U R' U D' // cross
+L U L' // 1st pair
+U' F U F' // 2nd pair
+U' R' U' R // 3rd pair
+F' U' L' U2 L U2' L' U L F // 4th pair/ZBLS
+U R2 U' R2' U' R U2' D' R U' R' D U' R U R2' // ZBLL
+"
+B U2 F' U' L U' D B R' F2 R U2 R2 D2 B2 D2 R2 D2 L' B2 F,4.95,"
+x2 // inspection
+D R' F' L2 F L' U R' U R2 U' R' U D // xxcross
+y' R U' R' U' L U' L' // 3rd pair
+U2' R' F R F' U' R U' R' // 4th pair/ZBLS
+U' R' U2' R U R' U R2 U' L' U R' U' L U2 // ZBLL
+"
+R F U L' B L' F2 R2 F' D2 F2 L2 B' L2 U2 B' D2 L' F',4.4,"
+x' // inspection
+D' U2' r R2' D U R U' R U D // xcross
+R U2' R' U R' U' R // 2nd pair
+U' R U' R' U R U R' // 3rd pair
+U L' U L U2' F U R U' R' U' F' // 4th pair/ZBLS
+U F R U' R' U' R U R' F' R U R' U' R' F R F' U' // PLL
+"
+B' L' U' D2 L' D R U' F L2 B2 D B2 U D B2 R2 B2 U L2 D2,4.57,"
+x // inspection
+U' l' L2 F' L' D y' L' U2 L R' // xcross
+L U' L' // 2nd pair
+R' U' R U2 R' U2' R // 3rd pair
+U F R U R' U' F' R U R' // 4th pair/ZBLS
+R U' R' U' R U2' R' U2 R' D' R U' R' D R U // ZBLL
+"
+R F2 B R' F D2 L' R2 U' L2 U' F2 B2 D B2 U2 F2 U2 L2 B' D',5.26,"
+x2 // inspection
+R2' R r' D U' r D L' U2 L R2 U' R' D2 R U R' D // xxcross
+y' U' R U' R2' U R // 3rd pair
+U' F R U R' U' F' R U' R' // 4th pair/ZBLS
+U' R U2' R' U' R U R' U2' R' F R2 U' R' U' R U R' F' U // ZBLL
+"
+U' R' D F L2 F L B U F2 L2 B2 D' B2 D B2 R2 D' B2 D,5.4,"
+x2 // inspection
+B F' R2' F R u' // cross
+R U R' U' R U R' // 1st pair
+U' R' U' R L' U L // 2nd pair
+y' L U2 L' U' L U L' // 3rd pair
+l U2 L2' U' L U L U2 l' // 4th pair/ZBLS
+U2 F' R U2' R' U2' R' F U2' R U R U' R2' U2' R U' // ZBLL
+"
+U D' R F D' L U' D R' L2 D2 R2 U2 B D2 B R2 D2 R2 D2 B2,4.46,"
+z2 // inspection
+F R' F D' R2 // cross
+U' R' L U2 L' // 1st pair
+U' R U' R' U2' L' U L // 2nd pair
+U2 R' U2' R U' R' U R // 3rd pair
+U' R U' R' F' U2' L' U L F // 4th pair/ZBLS
+U2 R U' L' U R' U' L U R' U2' R U R' U R U' // ZBLL
+"
+D2 F2 B L F D F U' D' L D' B2 U2 R2 L2 U' R2 U' R2 B2 U,3.75,"
+y' // inspection
+R2' F R2 D' U R' // cross
+L' U' L // 1st pair
+R' U' R U R' U' R2 // 2nd pair
+U2' R' U' R U R' // 3rd pair
+y' U2 L F' L' F L' U L // 4th pair/ZBLS
+L' U2 L U L' U L U' // ZBLL
+"
+F' U' B2 D R F' R U2 R D' R2 U' L2 B2 D2 B2 D F2 B2 R2 D',5.64,"
+x z' // inspection
+U' D R' F R2 r' U' L R' U R D r R' U' R r' // xcross
+U L U' L' // 2nd pair
+y R U' R' D D' R' F R F' // 3rd pair
+U2' F U F' // 4th pair/ZBLS
+U R' U' R U' U R' U R U R' U' R U R2' D' R U2 R' D R2 U2' R' U2 R U' // ZBLL
+"
+L' F2 L2 B2 F2 U' R2 D F2 U R2 U2 F2 R' D B U R2 F' U' R',4.38,"
+x' z' // inspection
+r R' D' L U' L U L' U' R U R2 // xxcross
+U2' R' F U2' F' // 3rd pair
+U2 R U' R' F' L' U2 L F // 4th pair/ZBLS
+U F U' R U' R' U R U R' U2' R U2' R' U F' // ZBLL
+"
+L D2 F2 L F D L F' L D2 B2 D' L2 D B2 U R2 U2 B2 U F2,3.75,"
+x' // inspection
+r U' D' R' U R' r U r' R U' R2' U' R D' // xxcross
+L U L' // 3rd pair
+y F R' F' R // 4th pair/ZBLS
+U' U L' U2 R U' L U R' U L' U L // ZBLL
+"
+U B' D R' B U2 B' R' U' B2 U2 B' R2 B' U2 F D2 F' U2 F U2,5.16,"
+z' y // inspection
+r' R U' R' r U r' D' F R // cross
+y' R' U' R // 1st pair
+U R U' R' U L U L' // 2nd pair
+R U' R' U L' U' L // 3rd pair
+U y' R' U' R U R' U2' R // 4th pair/ZBLS
+U2' F R U' R' U R U2' R' U' R U R' U' F' U // ZBLL
+"
+L2 U' F U2 F' R' D2 F' D B2 L D2 B2 R D2 B2 U2 R2 D2 R,3.92,"
+x z' // inspection
+R' U' F R' D' r y' L' U2 L D' // xcross
+L' U L U L' U' L // 2nd pair
+R' U2' R // 3rd pair
+U' F' L' U L U' L' U2 L F // 4th pair/ZBLS
+R2 D R' U R D' R' U R' U' R U' R' // ZBLL
+"
+B2 R' F2 D2 R' F2 R' B2 L' F2 D2 L' U L' F R U2 L' U R2,3.49,"
+x z // inspection
+D F U2 l' U2 D2 R // pseudo xcross
+U R' U' R // 2nd pair
+U R U' R' D' // 3rd pair
+y U' R U R2' F R F' // 4th pair/ZBLS
+U R2' U' R U F' U2 R' U2' R F U' R // ZBLL
+"
+L' F R F' B U L2 D' R U2 R' B2 L2 F2 R' B2 L D2 F2 L2 F',3.74,"
+z2 // inspection
+R F' r2' D U' R D // cross
+R U' R' // 1st pair
+U' L' U' L2 U L' // 2nd pair
+R' U' R U R' U2' R // 3rd pair
+F R U2' R' U F' U L' U' L // 4th pair/ZBLS
+U2 R U' R' U R U R' U R U' R2' D' R U R' D R U' // ZBLL
+"
+D L' D R L F' U' F L R2 F L2 B R2 F2 D2 F' D2 L2 F' U2,5.0,"
+L F' U R U' D' R2' U F2 // xcross
+y' U R U' R' U R' U' R // 2nd pair
+U2 L' U' L U L' U' L // 3rd pair
+U' R U' R' U R U' R' U R' F R F' // 4th pair/ZBLS
+U2' L' U2 l U2 U' U' l' L U2 R U' L' U L R' // ZBLL
+"
+F' U2 R U F' D L B U2 L' B2 L F2 R' F2 R' U2 R' B2 D2 B,5.01,"
+x2 y // inspection
+D R' F U' R D2 U2' R' U R F' // xcross
+R U R2' F R R' F' r U R U' x' U' L' // 2nd/3rd pairs
+U L' U L U2' L' U2 L2 F' L' F // 4th pair/ZBLS
+L' U R U' L U2' R' F' r U R' U' r' F R2 U' R' U' // ZBLL
+"
+D' B2 U' B2 D2 F2 U L2 U' L2 U2 L2 R' B' F R2 U B2 R F2,4.52,"
+y // inspection
+r' R U' F' R' D r y R U' R' L U2 L' y' U D // xxcross
+R U' R' U' L U L' // 3rd pair
+F' L' U2 L U' F U' R U R' // 4th pair/ZBLS
+U' R' U' R' D' R U R' D R U' R U' R' U2 R U2' // ZBLL
+"
+L' D F R F L2 F D2 R2 D F2 D' L2 F2 L2 U B2 D B U2,3.82,"
+x // inspection
+R' F' r' U' R' F // cross
+U' R' U R // 1st pair
+L F' L' F u' L' U L u // 2nd/3rd pairs
+F' U F R U R' // 4th pair/ZBLS
+U' L' U2 L U F L' U' L U L F' L2' U L U // ZBLL
+"
+F B' R F2 U' L F R F L2 F2 D' R2 L2 F2 L2 U' L2 D2 R2 B2,4.24,"
+x' // inspection
+R' U D' x D U' R' F' U D // xcross
+U R' U2' // 2nd pair
+R2 U2' R' // 3rd pair
+y' L' U' L U' L F' L' F // 4th pair/ZBLS
+U F R U' R' U' R U2' R' U' F' R' U' R U' R' U2' R // ZBLL
+"
+R2 F2 B' U' L' F B' R2 D2 L2 U R2 F2 L2 D' F2 B2 D L U2 F2,4.65,"
+y2 // inspection
+F r2 U2' L' U L D' U L' U' L2 F L' // xxcross
+U2' R' U2' R2 U R' // 3rd pair
+y R U R' U R U' R' // 4th pair/ZBLS
+R U2' R' U' R U R' L' U U' U R U' L U2' R' U // ZBLL
+"
+F U L D B U' D' B D' F2 U2 R2 D2 B R2 B' D2 B' L2 F' U2,3.46,"
+z2 y // inspection
+R' U' D R U2 R2 U' R' y' R U' R' D // xcross
+R' U' R // 2nd pair
+U2 R U2' R' // 3rd pair
+U' F U2' R U' R' F' // 4th pair/ZBLS
+U R U2' R' U2' L' U R U' L R' U' // ZBLL
+"
+D2 B R' F2 U L D L' F L2 F2 U2 R2 L2 F' D2 F U2 B L2,4.46,"
+x2 y // inspection
+D' L R U2' r U2' r' F' U F U D // xcross
+R' U2' R // 2nd pair
+U' L' U L U L' U' L // 3rd pair
+y' U2' L' U2 L U' l' U l U l' U' l // 4th pair/ZBLS
+U R U R' U R U L' U R' U' L U U // ZBLL
+"
+L' D' L' F' D2 R U' L' U' L2 D2 B' R2 U2 B' R2 U2 B2 D2 B2 U',4.01,"
+x' // inspection
+r' R U r' U F2 r R' U R U R U R2' F R D // xxcross
+R U' R' F U F' // 3rd pair
+R U R' U2' F' L' U2 L U' F // 4th pair/ZBLS
+U' R U R' U R U L U R' L' U2 L U L' U2 // ZBLL
+"
+F' L B2 U2 B2 L' B' U' R2 D F2 L2 B2 U2 R2 U2 D R2 L U,5.42,"
+x2 y // inspection
+L2 l' U r' D' R2 U R' // pseudo xcross
+U R' U2' R y U R' U R // 2nd pair
+U R U' R' D // 3rd pair
+U' U' F U F' L F' L2' U' L U F // 4th pair/ZBLS
+U' R U R' U R U2' R' U R' U' R U' R' U2' R U2 // ZBLL
+"
+F' D L' B R' B2 U F2 D' L' D2 F D2 F R2 U2 R2 D2 F' B' R2,4.3,"
+x' z' // inspection
+R2' U x L2 U L' R U' R' F U D // xxcross
+L' U L U R' U R L' U2 L U F U' F' // 3rd pair
+R' U R U' R' U2 R U' R' U R // 4th pair/ZBLS
+U F R U R' U' R U' R' U' R U R' F' U2 // ZBLL
+"
+B2 R2 D F2 D U R2 U L2 U' B2 L' F2 U B' R' D' L' U,3.55,"
+x' z2 // inspection
+F r' R' D r U r' R U' R D // xcross
+U R U R' // 2nd pair
+d' R' U' R // 3rd pair
+r U r' U' R U' R' r U r' // 4th pair/ZBLS
+U R U R' U R U2' R2' U' R U' R' U2' R U2 // ZBLL
+"
+B2 U' F D2 L B' R' U' R B2 R2 D B2 R2 B2 U D' F2 D F2,5.36,"
+L U' D' R' U' F L U L' U' R' // xcross
+y' U2' L' U2 L U L' U' L // 2nd pair
+d' U' R' R U R' U2' R U R' U' R // 3rd pair
+F U R' F R F' U2 F' // 4th pair/ZBLS
+U2' F R U R' U' R U R' U' F' U' R' F' U' F U R U // ZBLL
+"
+R F2 R D L2 F2 U' B' L2 U' R2 U2 D R2 F2 B2 D F2 D' B2 F,3.76,"
+x z' // inspection
+U' R' U' r' D' R // cross
+U2 D L F' L' F // 1st pair
+y U R' U2' R // 2nd pair
+U R U2' R' D' // 3rd pair
+U2' L F' L' F U2' L F' L' F // 4th pair/ZBLS
+U R' U2' R U R D R' U' R D' R' U R' U R U' // ZBLL
+"
+D R2 D' R2 D L2 D2 U' L2 U' F2 U2 R' F L2 B' L2 U2 F' R',3.6,"
+y // inspection
+U' R' F D' U' R U R F' // xcross
+U L' L U L' U L // 2nd pair
+y' U' R' U R // 3rd pair
+L F' L' F U' L' U L // 4th pair/ZBLS
+U' R U R' U R U2' R' U' R U' L' U R' U' L U' // ZBLL
+"
+B R' F2 U L2 D' R2 D2 F2 U' B2 F2 R2 U2 R' D' F D U' F L2,4.96,"
+z2 y // inspection
+D' U2' L' U L' U' L2 F' L' // xcross
+y R' U' R D' R U2' R' D // 2nd pair
+U L' U' L U L' U' L // 3rd pair
+U F' U L' U L U' F // 4th pair/ZBLS
+U' R' U' R U' F U' R' U R U F' R' U R U2' // ZBLL
+"
+D L2 F2 R2 D B2 F2 L2 U B' U2 B R' D2 B' U' R' F' D2 F2,3.14,"
+x y2 // inspection
+r' F r2 R2' U R' U' R U' L' U L2 F' L' D // xxcross
+L' U L // 3rd pair
+y U R' F R F' // 4th pair/ZBLS
+U R U R' U R U2' R' U R U2' R' U' R U' R' // ZBLL
+"
+L2 D2 L2 U B2 U F2 D F2 U2 B2 L2 U2 R' B U F L B2 R D' U2,5.62,"
+x' z' // inspection
+R U' R U R R // cross
+z R' U' R R U R' // 1st pair
+U' U' z U' R' U // 2nd pair
+z' y R' R R' U2' R U R' U' R // 3rd pair
+y' U R' U2' R // 4th pair
+U R' R U' U' r' U' R U' R' U2 r // OLL(CP)
+U // AUF
+"
+B2 U2 B' U' L2 F2 D' B2 L2 F2 U B' L F L' D2 F2 D2 R2,5.85,"
+z2 y // inspection
+U' R' x U' U' r' D' R' R' // xcross
+U' R U' R' U R U R' // 2nd pair
+r x' y' d R' z U' R U // 3rd pair
+z' U R U' R' // 4th pair
+r U' U' R' U' R U' r' // OLL(CP)
+"
+F2 U' L' U2 F D2 F2 R2 F2 R2 F2 U R D' R2 F2 R2 B L',2.77,"
+x // inspection
+U' r' B' R2 U R' u' R2' // xxcross
+U2' L' U' L R // 3rd/4th pairs
+U' F R U R' U' R U R' U' F' // OLL
+U x R' U R' D2 R U' R' D2 R2 // PLL
+"
+U L2 B2 R2 F U2 L2 B' U2 B U' F U' R' U R' B2 D' R,3.52,"
+y // inspection
+F2 D2 R U' R' F R U2 R' U' R D // xxcross
+R' U2' R U' R' U R // 3rd pair
+L F' L' F U' L F' F F' L' F // 4th pair/ZBLS
+U R' U' R U' R U R2' U R U' R U R' U' R U' R' U' // ZBLL
+"
+F' U B2 F2 D' B2 F' U' B2 R B' F2 L' B D B,3.78,"
+z2 y // inspection
+R F R U r2' R' U' R' F R // xxcross
+U R' U R U' L' U2 L // 3rd pair
+y U U2' r U' r' U' r U r' // 4th pair/ZBLS
+L' R U R' U' L U R U R' U' R U' R' U // ZBLL
+"
+R U2 B' L2 B2 L2 R F2 U2 L2 R' D2 U B' U' L D B' F2,3.28,"
+z2 y // inspection
+L F L F U' F D U R' U' R D // xxcross
+L' U L U R U R' // 3rd pair
+y' U2 R U' R' // 4th pair/ZBLS
+U2 R U' R' U' R U R D R' U2 R D' R' U' R' // ZBLL
+"
+L D2 R F2 D2 L2 U2 L2 U2 R' D' B D R' F' R' F2 D2 L,3.7,"
+x z' // inspection
+R' D r D2 L // cross
+U L' U' L // 1st pair
+U R U2' R' U2 R U' R' // 2nd pair
+u R' U' R D' // 3rd pair
+U2' R U' R' U F' L' U' L F // 4th pair/ZBLS
+F U R U' R' S R' F' R U R U' R' S' // ZBLL
+"
+D' F U L R2 D2 R2 D2 R' D2 R' D2 U R2 U' R D U B',3.85,"
+x z // inspection
+F' D r R' D2 // cross
+L U L' // 1st pair
+D U R' U' R D' // 2nd pair
+y R U' R' U' L U L' // 3rd pair
+R R' U R U R' U R U' R2' F R F' // 4th pair/ZBLS
+U R' U2' R U R' U R2 U2' R' U' R U' R' U' // ZBLL
+"
+U2 L D2 L F2 D2 F2 L' U2 F' L U2 L' D' L' R2 B R' D,6.64,"
+x2 // inspection
+D F z U z' F' R D' R2 // cross
+U' R' // 1st pair
+U y' y' R' U' R // 2nd pair
+U y' R' U' U' R U R' U' R // 3rd pair
+y' R' U' U' R U R' U' R // 4th pair
+F U R U' R' F' U' R' U' U' R U R' U R // OLL(CP)
+U z U' R U' R' U' R' U' R U R U2' // EPLL
+"
+R2 F2 D F2 U2 B2 D B2 F2 U B' R F' R2 D' R2 B2 R U',9.48,"
+x' z' // inspection
+r' R D D F' D' R' F' U' F R' F R U' R' F R F R' F' // xxcross
+U' R' U R U y' y' R' U R // 3rd pair
+U' y' R U' R' U R U' R' // 4th pair
+U' F R' F' R U R U' R' // EO
+R' U' R U R U R' U' R' U R U R U' R' U' // ZBLL
+"
+R2 B2 U2 L2 U B2 D2 F2 D' R2 F L2 D2 R D2 R U L' U' R',6.12,"
+x2 y // inspection
+R U' F' F' U' R' U R2 // xcross
+U' R' U' U' R U R' U' R // 2nd pair
+y' U' y' R' F R F' R' U' R // 3rd pair
+y' R' U' R U' R f' U' f // 4th pair/ZBLS
+U' U' U' F' r U R' U' r' F R // ZBLL
+"
+U' L2 D2 U F2 D U L U2 F R2 B F' R' U' R U' R2,7.07,"
+z2 y // inspection
+R' D' R D F' D R' // cross
+U R U2 R' U' U' R U' R' // 1st pair
+U2 y' y' R' U' R U' R' U' R // 2nd pair
+R U R' U' F U F' // 3rd pair
+R U2 R' U' R U2 R' // 4th pair
+U U' U' F R U R' U' F' // EO
+R U R' U R U2 R' U' // ZBLL
+"
+B2 F2 L2 D' U2 R2 F2 U B D U' L2 D R U F L' B R,7.27,"
+x z // inspection
+D' r' F // pseudo xcross
+U R2 U' U' R' U R2 U' R' // 2nd pair
+y U' R2 U' U' R U2 R' U y' R' U' R // 3rd pair
+y R' U' U' R U R' U' U' R // 4th pair
+F U R U' R' F' // EO
+U' R U R' z U' z' U' U' R U' R' U' R U' R' z U z' U // ZBLL
+"
+D2 B' U2 L2 F R2 B2 U2 F R2 U' B U2 F L' B U2 B2 R',6.82,"
+y z2 // inspection
+R' F' U' R' U' R U D2 // FB
+r R U' R U' R' U2' R' U R // SS
+U R U r' // SP
+U' r' F R' F' r R U' U' R' U' r // CMLL
+U' U' M' U2' M' U M' U M' U2' M' U M' M' // LSE
+"
+B U2 R' U' L2 F' D R' B2 R L U2 R F2 L D R U F2,7.16,"
+x' z' // inspection
+F r f' f' D2 f' // FB
+z r U r2 U' U' r U r' // SS
+U' R' U2' R U R' U' r // SP
+U R' U' R U' R' U R U' R' U F' U F r // CMLL
+M' U M' U M' U' // EOLRb
+M U2' M' M' U2' M' // EP
+"
+D2 L2 D2 B' R2 F' R2 D2 L' U B' L' B D' F D' F2 U2,8.02,"
+z' y // inspection
+r R u' U' M' M' U' F // FB
+r2 U M' M' U' r U' r' // SS
+U M' U M r' U' r // SP
+U R' U' R U' R' U' r f' U f M' R' // CMLL
+M' U2' M' U2' M' U M' U M' U' U' M U M' M' U' // EOLRb
+M U' U' M U2' // EP
+"
+L' F' R D B D2 R2 D2 R2 B' F2 D2 U' R F' D2 U2 B2 R',7.97,"
+x' z // inspection
+R' U R U' F' U' F' D' // FB
+r' U R2 U' U' r' U r r' U' R U r U' r' // SS
+M U M' R' U' r // SP
+U2' R' U' R U' R' U2' R R U R' U R U2' R' // CMLL
+U M U' M' U' M U M' // EOFB
+U M' U2' M' M' U2' M' U // EP
+"
+U' R2 D2 F2 U F2 R F2 D R2 D2 U' B D' R D F2 R2,8.18,"
+x y // inspection
+R' u' u' F' U r F' // FB
+r2 U' R2 U' U' R U2' R' U' R U R' // SS
+R' U' R U M' R' U R u M' u' // SP/fix centers
+U F R U' R' U R U2' R' U' F' // CMLL
+U' U' M' U' M U' M' U' U' M U M' M' U' // EOLRb
+M' U' U' M U2' M' M' // EP
+"
+U' L' D2 L2 U2 B2 R' D U B R2 B U F' R' B' U,4.6,"
+z2 y // inspection
+R' D L F' R2 U D F' // cross
+D' R U' R' D // 1st pair
+L' U L2 U' L' // 2nd pair
+U2' L' U2 L U L' U' L // 3rd pair
+U2' R' F R F' // 4th pair
+U' R U2' R' U' R U' R' // OLL
+U R U' R' U' R U R' U R' D' R U' R' D R2 U R' U2' // PLL
+"
+R2 D' R' F R2 B R2 F' U2 B L2 D R D R2 U2 B2 F D',4.83,"
+x' z2 // inspection
+U l U' D' R U' R' D D' R' D D R' F R D // xcross
+U' R U' R' U y' U L' U' L // 2nd pair
+U R' U2' R y U' L' U L // 3rd pair
+U' R U' R' U2 R U' R' // 4th pair
+U S R U R' U' R' F R f' // OLL(CP)
+R' U' R U' R U R U' R' U R U R2' U' R' U // EPLL
+"
+R' U F' R B' L2 F' L2 U B2 D2 L' D2 B2 R' L' D2 L2 B,5.09,"
+x z2 // inspection
+L l' D' L R' F R // pseudo cross
+y' U' R U' R' U R U' R' // 1st pair
+U' L' U' L y' U' R' F2 R // 2nd pair/finish cross
+y' R U R' U R U' R' // 3rd pair
+y' U2 R U R' U' R U R' // 4th pair
+U2' U' U' R U R' U R U2' R' U R U2' R' U' R U' R' // 2GLL
+"
+F' B U2 R D F' R' D2 R' B' R2 D2 B' R2 D2 F R2 U2 B2,3.81,"
+z2 // inspection
+R' D R U' R' D2' R' D // xcross
+R U' R' y L' U L // 2nd pair
+R' D' R U R' D R // 3rd pair
+y U2' R U' R' F R' F' R2 // 4th pair
+U R' U R U2' R' // OLL(CP)
+U' R U R' U R' U' R2 U' R' U R' U R U' U' // EPLL
+"
+U2 R B' R2 F2 D R2 F2 R2 U L' U2 L' U R D' L2 R2,4.51,"
+D U' B R2' F2 // cross
+D' R U' R' U R U' R' D // 1st pair
+U y' R' F R F' R U' R2' // 2nd pair
+F U' F' R // 3rd pair
+U L' U L U' L' U' L // 4th pair
+U' r U r' R U R' U' r U' r' // OLL
+R U R' F' R U R' U' R' F R2 U' R' U // PLL
+"
+D U F2 U' R2 B2 R2 B2 F2 U2 B L B' R D R' B' R' B D2,2.72,"
+x2 // inspection
+U' L' R D R2' F' U' D // xcross
+R' F U' F' R2 // 2nd pair
+U2 R' F U F' // 3rd pair
+R U' R' U S' R U' R' S // 4th pair/ZBLS
+U L' U R U' L U R2' // ZBLL
+"
+F U2 R2 L' F' U' R L2 F' U2 F B2 U2 D2 R' D' F' U,4.64,"
+y // inspection
+D U' R' r F R' U R u' // xcross
+U L' U' L R' U' R // 2nd pair
+U R U' R' U' F U' F' // 3rd pair
+R2 D r' U r D' R' U' R' // 4th pair/ZBLS
+U F R U R2' F R F' R U' R' F' U2 // ZBLL
+"
+R2 D2 F2 U2 L F2 R F2 R2 F2 D' F' R U B2 D2 L2 U F,4.72,"
+D U' l D R U' R' M' // xcross
+U' R U' R' y U R U' R' // 2nd pair
+U' L' U' L // 3rd pair
+y R U' r' U R U' R' U' M' // 4th pair/ZBLS
+U2 x' R2 U2' R' U2' R' F R F' L F' L' F l' U // ZBLL
+"
+B' L' B' L2 B F' L2 U2 B' U2 R' F D B2 L' D2 L' B' U,3.85,"
+x' // inspection
+D' r' D F' D' U R2 // xcross
+D U2 L' U' L u' // 2nd pair
+R' U' R // 3rd pair
+U R U2' R' U r U' r' U' r U r' // 4th pair/ZBLS
+U R2' D' R U2 R' D R U2 R U // ZBLL
+"
+F' U' F2 U' R F2 B L D R' F U2 D2 B2 D2 L2 F' R2 D2,5.41,"
+x2 // inspection
+D U' R' F D' R L U' L' E' // xcross
+U' R' U' R U' R' U R // 2nd pair
+d R U2' R' U' R U2' R' // 3rd pair
+y U' r U' r' U' r U r' // 4th pair/ZBLS
+F R U' R' U' S S' R U2 R' U' R U' R' U' R U2 R' U' F' U' // ZBLL
+"
+L2 U L2 F' B R F B2 L D U2 R B2 D2 B2 R L F,4.1,"
+y' // inspection
+r' R2 U' F' U L u' L' U L U' D' // xxcross
+R U' R' // 3rd pair
+F' L F L2' U L U' L' U2 L2 F' L' F // 4th pair/ZBLS
+U' R' D' R U2 R' D R U R U2' R' U R U R' U' // ZBLL
+"
+U' R2 B2 D F2 U L2 F2 D' F2 L' B' R D L D2 L D' F' L',4.72,"
+y x' // inspection
+R2' F R2 U2' R' U' L u' L // xxcross
+U R' D' R U' R' D R // 3rd pair
+y' U2 F' L F L2' U L U' L' U' L // ZBLS
+U2 U R U2' R' U' R U' R' U2 R' U2' R U R' U R U' // ZBLL
+"
+L2 D' F2 U B2 R2 U2 F2 R2 D2 L' U L B' U L2 F L2 R2 F2 L' U',5.39,"
+x2 y // inspection
+B U L U' L F L' R2 y R U' R' D // xcross
+L' U L // 2nd pair
+R U' R2' U' R // 3rd pair
+U2 r U R' U' r' R2 U' R' // ZBLS
+U' U R' U' R' D' R U R' D R3 U R' U R U2' R' U' // ZBLL
+"
+L2 U' F2 L2 D B2 R2 D2 F2 L2 B L2 B' R D2 F' L R2 F R' F2,4.62,"
+F D' R' U' D' R d R U2' R' u' // xcross
+U R' U' R // 2nd pair
+U U' L' U' L // 3rd pair
+U2 U' L2 D l' U' l D' L' U' L' // ZBLS
+R U2' R' U' R U' R' U' // ZBLL
+"
+U L2 D2 B2 F2 D' B2 L2 F2 L' U2 R D L' B' F2 R F2 L F U',4.77,"
+z2 // inspection
+R F D2 R' L F' L2' U L2 // pseudo xcross
+U' L' // 2nd pair
+D U' R' U R U' R U R' // 3rd pair
+y U2 F R' F' R2 U R' U R' F R F' D' // ZBLS
+U2 R L' U' L U R' U2' L' U2 L U // ZBLL
+"
+U2 F2 U R2 U' F2 U R2 D L2 F' D' L' D B L U2 F D2 U R',6.42,"
+y' // inspection
+D' R' F' R' U' r U' r' y D' R' U' F R F' // pseudo xcross
+R' U' R u' // 2nd pair
+y' R' U' R U2' R' U R // 3rd pair
+U2' R U U' R' r r' F' r U' r' F2 // ZBLS
+R2 U R2' F' R U R' U R U2' R' F R2 U' R2' U' // ZBLL
+"
+L2 B D2 F2 D R2 F2 U R2 D L' B R2 U' R2 D' R2,7.41,"
+x' // inspection
+r' R2 B2 U' R' F R // xcross
+y' y' U' U' U' U' R U' R' U L' U' L U D R U' R' D' // 2nd pair
+U' U R U' R' U R' U' R // 3rd pair
+U R U2' R' U' R U R' // 4th pair
+U R u u' U R' U R U2' R' F R U R' U' F' // OLL
+U2 R R' R U R' F' R U R' U' R' F R2 U' R' U' // PLL
+"
+F' B2 L F2 D2 L D2 B F2 R B2 D B' L U L2 D' R' F2,4.42,"
+z2 // inspection
+U D F R2' U' R U D' // xcross
+L U L' U L U' L' // 2nd pair
+y' U2' R' U R d' L' U L // 3rd pair
+U2 R U' R' U2 R U' R' // 4th pair
+F R U R' U' F' // OLL
+U2' R U R' U' D R2 U' R U' R' U R' U R2 D' U // PLL
+"
+D2 B' R' B D B' U' L2 U' F2 U2 L2 B2 L2 B2 D' F2 B2 L U,4.22,"
+y2 // inspection
+R2' D L' D R D // cross
+U R U' R2' U' R // 1st pair
+d R U R' U2 R U' R' // 2nd pair
+U' L' U' L y' L U2 L' // 3rd pair
+y' U' R' U' R // 4th pair
+U R U R' U' R' F R F' // OLL
+U R U R' F' R U R' U' R' F R2 U' R' U // PLL
+"
+D F2 L2 U' R2 U2 F2 U L2 F2 D F2 R' F' D U B2 L2 D' R2 F',4.56,"
+z2 y // inspection
+R' D r U' r' R U' R U' R' U R D // xcross
+y' U L U' L' // 2nd pair
+R' U' R U' f R f' // 3rd pair
+R' F R F' R U' R' // 4th pair
+F U R U2' R' U' R U2' R' U' F' // OLL
+x R' U R' D2 R U' R' D2 R2 // PLL
+"
+U2 L B2 L' U2 L2 U2 B2 R2 F2 U2 B L' R2 F U' L R B D,4.36,"
+x2 // inspection
+U' r2' R U' D2 // cross
+R U' R' U' L' U' L // 1st pair
+U L U' L' // 2nd pair
+f R f' // 3rd pair
+d' L' U L U' L' U L // 4th pair
+U' R U R' U R U2' R' // OLL
+U' R U R' U' R' F R2 U' R' U' R U R' F' U2' // PLL
+"
+B2 F2 U2 L D2 F2 L' D2 U2 B2 R D2 U F' R2 D L' R' B U L2,4.81,"
+x' y2 // inspection
+U' l L2' D' F R U2 R D // xcross
+y' U' L' U L // 2nd pair
+y y' U D' R U' R' D // 3rd pair
+y U' L' U' L U' L' U L // 4th pair
+r' R2 U R' U R U2' R' U M' // OLL
+R2 U R' U R' U' R U' R2 U' D R' U D' D R D' U // PLL
+"
+F D2 B2 U' F2 R2 B2 F2 R2 D' L2 U L' D L' R B U' F' R',4.53,"
+x' y2 // inspection
+D r' R D2 L' U L U r U' r' // xcross
+y r' U' R U M' // 2nd pair
+U L' U' L U' L' U L // 3rd pair
+y' R' U R U R' U' R // 4th pair
+R U R' U R U' R' U' R' F R F' // OLL
+U R2 U R' U R' U' R U' R2 U' D R' U R U D' // PLL
+"
+L B L2 B2 L' F2 D2 R U2 L' D2 L2 R' B U B2 L2 D2 U' L U,5.27,"
+y // inspection
+U L' D R D2 F R2 U' D R U' R' D // xcross
+y' U' R' U2' R U R' U' R // 2nd pair
+D U' R U' R' D' // 3rd pair
+U2' R U' R' U R U' R' // 4th pair
+U R' F U R U' R2' F' R2 U R' U' R // OLL(CP)
+R' U R' U' R3 U' R' U R U R2' U // EPLL
+"
+B D' F' U' L D R' L' D L' D2 R' D2 F2 L' D2 R' B2 L' D2 B2,4.9,"
+z y' // inspection
+R2 U' r' B // cross
+D R U' R' u' // 1st pair
+U2 R U' R' U R U' R' // 2nd pair
+U2' L' U2 L2 U L' // 3rd pair
+y' U R U' R' U R U R' // 4th pair
+F R U R' U' F' // EO
+U U' R U R' U R U2' R' U' R U2' R' U' R U' R' U // ZBLL
+"
+L2 B2 R2 U' R2 F2 D L2 B2 U2 F2 R' D2 B' L' R' U2 F D' R2 D2,7.82,"
+y' // inspection
+B' R' F D2 R2 D' D D' R // cross
+d' L' U' L // 1st pair
+y U R R' U U' R U' R' U R U R' // 2nd pair
+y' R U R' D2 U' R U R' D2 // 3rd pair
+U' U' R U' R' U R U R' // 4th pair
+U r U2' R' U' R U R' R U' U R' U' R U' r' // OLL
+U' R U' R2' D' R U R' D R U' R U' R' U R U R' U // PLL
+"
+L2 B2 U R U F R2 D' F2 L F2 R D2 R D2 B2 D2 R,4.94,"
+R U2' F L' R D F2 // xcross
+U' L' U' L U F' U' F U R U' R' // 2nd pair
+y' L' U L D R U' R' U R U R' D' // 3rd/4th pairs
+U2 L F' L' U' L U F U' L' // OLL
+L' U' L F L' U' L U L F' L2' U L U // PLL
+"
+U' F2 L2 B' F2 L2 D2 F' L2 F' U2 R' D B' F L B2 U L',5.68,"
+z2 // inspection
+F' R' F2 D' R B2' D' // cross
+L' U L2 U' L' // 1st pair
+y' U' R' U2 R U' R' U R // 2nd pair
+U F' U' F U R U' R' // 3rd pair
+y' L' U L y' R' F R F' // 4th pair
+R' F R U R' U' F' U R // OLL
+U x R' U R' D2 R U' R' D2 R2 x' U2 // PLL
+"
+U L F U2 L2 B F2 L2 D2 B' L2 F' L2 D' B' U' L' B R2 U2,6.46,"
+x2 y // inspection
+B' U' R D U' R' D' R // cross
+U' L U2 L' // 1st pair
+U R' U2' R L' U L // 2nd pair
+y U' R U R' U R U R' // 3rd pair
+y' U2 R U U' R' U' R U' R' U R U R' // 4th pair
+U2' U2 r' R2 U R' U R U2' R' U M' // OLL
+U' R U' R2' D' R U R' D R U' R U' R' U R U R' U2' // PLL
+"
+R B2 F2 R2 F2 U F2 D R2 D' B2 U' R2 F L' B2 D U' F' L2 B,5.18,"
+y' // inspection
+U' L F' L2' D' y' R' B' L U L' D' // xcross
+R' U R U' R U R2' // 2nd pair
+U R U' R' U' R // 3rd pair
+y' U' R' F' R U R U' R' F // 4th pair
+R' U' R U' R' U2' R // OLL
+R2 U R' U R' U' R U' R2 D U' R' U R D' U' // PLL
+"
+R2 U F' L' B2 R' L D L' F R2 D2 F2 R2 F' D2 B L2 F2 L2 D2,6.48,"
+x y2 // inspection
+r' F R D' R U' L D // bencross
+y' R U' R' U' L U L' // 1st pair
+R U' R2' U R // 2nd pair
+U2 R U' R' U2 F U' F' // 3rd pair
+U R U' R' U R U' R2' F R F' // 4th pair
+y U2 R' U' F U R U' R' F' R // OLL
+M2' U2' M' M' U2' R' U' R' D' R U' R' D R U R' D' R U R' D R2 // PLL/fix cross
+"
+B2 D2 U' F2 L2 D' B2 F2 D' F2 B U2 L F U2 B R2 D2 R B',5.23,"
+x // inspection
+D F r D' R' F // cross
+R U R' U' R U R' // 1st pair
+U' L U L' // 2nd pair
+y' U2 U2 L U' L' // 3rd pair
+U R U R' F R' F' R // 4th pair
+U' r U2' R' U' R U' r' // OLL
+U2 R U R' F' R U R' U' R' F R2 U' R' U2 // PLL
+"
+D2 F D' B2 L' B2 D2 L B2 R2 U2 L' R2 U2 B' U2 R2 D L F2 R,4.89,"
+z2 y // inspection
+F' R' U R' D R2 U' R2' U2' R y' U R' F R // xxcross
+y' U R U' R' U R' U2' R // 3rd pair
+U2' F U R U' R' F' U' R' F R F' // 4th pair
+r' U r2 U' r2' U' r2 U r' // OLL
+U2 x R2' D2 R U R' D2 R U' R // PLL
+"
+L2 B' U F2 R' L F' D' R U L2 B2 D' B2 U2 D L2 F2 B2 D' F2,5.16,"
+y' // inspection
+R2' D R U' y' R' F R // cross
+U2' L U L' // 1st pair
+R' U' R r' U' R U M' // 2nd pair
+R U R' U R U R' U' L' U L // 3rd pair
+F U R U' R' F' R U' R' // 4th pair
+F' U' L' U L F // OLL
+U' R U R' U' D R2 U' R U' R' U R' U R2 D' U // PLL
+"
+D2 U2 F' U2 B D2 B' D2 U2 R2 U R' F2 D' U' B' F2 L B',6.57,"
+z2 // inspection
+R' F D2 R U R r U' r' // cross
+d L U' L' // 1st pair
+R U' R' U' F U' F' // 2nd pair
+U2 R' U2' R2 U R' // 3rd pair
+y U R U' R' d R' U2 R U R' U2 R // 4th pair
+U' R U R' U R U2' R' R U2' R' U' R U' R' R U R' U R U2' R' U' R U2' u u' R' U' R U' R' // 2GLL
+"
+U' L U R L2 U D2 R F2 R2 B R2 U2 F R2 F' U2 F2 U2,5.78,"
+x y2 // inspection
+r F' R2' F D2 // cross
+L U L' // 1st pair
+U R' U' R L' U L y U2 R U' R' U' F U' F' // 2nd pair
+U2 R U' R' D2 U' R U R' U' R U R' D2 // 3rd/4th pairs
+L' U' L U' L' U2 L // OLL
+U' R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R // PLL
+"
+R L2 U2 F' D2 L2 R2 F R2 B2 D2 R2 U2 R' D' L2 D' B2 R U R,5.24,"
+z2 // inspection
+R' F R' D2 // cross
+L U' L2' U L // 1st pair
+U2' y R U' R2' U' R // 2nd pair
+U' R U R' U R U' R' // 3rd pair
+U' L' U2 L U' F U F' // 4th pair
+U' R U2' R2' F R F' R U2' R' // OLL
+R U' R' U' R U R' U R' D' R U' R' D R2 U R' // PLL
+"
+U F2 L2 B R2 B U2 R2 F D2 F' U F L' U2 F2 R' D2 B' L',6.93,"
+x2 y // inspection
+F' L F' L B' B2' U R U' R' D L' // pseudo xcross
+u' u U2' R' U R U' L U L' // 2nd pair
+y' R U' R' y' U R' U' R U' R' U' R // 3rd pair
+y' U R U R' r' R U2' M' // 4th pair/finish cross
+U' r U' r' U' r U r' F' U F // OLL
+U' x R' U R' D2 R U' R' D2 R2 // PLL
+"
+U' B2 F2 U2 F2 R2 U' L2 R2 U2 R B D2 L2 F2 L U' F' L' D2,5.2,"
+x' z' // inspection
+F r U' R D' R' D2 // cross
+R U R' // 1st pair
+U2' L' U' L2 U L' // 2nd pair
+y' R U2' R' U L U L' // 3rd pair
+U2 R U' R' d R' U2 R U2' R' U R // 4th pair
+U R U2 R D R' U2 R D' R2 // COLL
+R' U R' U' R3 U' R' U R U R2' U' // EPLL
+"
+D' R2 B2 D' B2 L2 D R2 U2 B2 U B' U L D2 L2 D R' D2 L F,5.79,"
+y2 // inspection
+R2' F2 D2 R' U R' L U L' U' F // xcross
+U' R' U R U' R U R' // 2nd pair
+L' U' L U F U' F' // 3rd pair
+y R U' R' U R U' R' // 4th pair
+U' R' F R U R' U' F' U R // OLL
+U' R U R' F' R U R' U' R' F R2 U' R' // PLL
+"
+R' B2 L' D2 L2 B2 D2 B' L2 D2 B U2 F R' B2 F2 D L B' F,5.44,"
+y' // inspection
+R' B' R D F' U' D // cross
+L' U' L R' R R' U' R // 1st pair
+U2 R U2' R' U R U' R' // 2nd pair
+L' U' L2 U L' // 3rd pair
+y' R' D' R U' R' D R U R U' R' // 4th pair
+U' F R' F R2 U' R' U' R U R' F2 // OLL
+L' U' L F L' U' L U L F' L2' U L // PLL
+"
+R2 D' B2 U2 F2 L2 R2 U' B2 U R2 B' D L' R F' D2 B F2 D2 U',4.33,"
+z y // inspection
+U' r' U R' F D' // cross
+F U' F' // 1st pair
+U' R' U R U L U L' // 2nd pair
+y R U' R' L' U L // 3rd pair
+U R U' R' U R U R' // 4th pair
+U' l' U' L U' L' U2 l // OLL
+U2' x R2' D2 R U R' D2 R U' R // PLL
+"
+R U' R2 D L2 U2 L2 B2 U2 R2 U' F2 L2 F D B2 U2 F' D L' U2,5.73,"
+y // inspection
+B R' U R' U R U' R' D U' U' r U' r' // xcross
+U y' U2 F' U' F R' F R F' // 2nd pair
+U' L' U L // 3rd pair
+y F U R U' R' F' U' R' F R F' // 4th pair
+U r' U2' R U R' U' R U R' U r // OLL
+x R2' D2 R U R' D2 R U' R x' U' // PLL
+"
+L' U' F' R' B R' U2 B' D B2 R2 B2 R2 U2 L' D2 R F2 L' B2,4.56,"
+x // inspection
+D x' R D R F' R D' // xcross
+L' U L U' L' U' L // 2nd pair
+R' U' R U' R' U R // 3rd pair
+y' d U' R U R' F R' F' R // 4th pair
+U' r' R2 U R' U R U2' R' U M' // OLL(CP)
+U' M2' U M U2' M' U M2' U2' // EPLL
+"
+F' L2 U2 B R2 D2 R' U B2 R2 D F2 U B2 R2 L2 U' R2 L2 B,5.64,"
+x2 y // inspection
+L B U2 R2' D R2 D' // cross
+L' U' L R' U R // 1st pair
+y' R U2' R2' U' R // 2nd pair
+U2 y' R' F R F' R' U' R // 3rd pair
+U2' F' U' F U R U' R2' // 4th pair
+U' R U' R' U2' R F R U R' U' F' // OLL
+U' F R U' R' U' R U R' F' R U R' U' R' F R F' U // PLL
+"
+L2 F2 U2 F' L2 D2 U2 B D2 L2 B' F2 D' B R U2 L B L2 R D',5.61,"
+x' // inspection
+D r' U2 F' U' R' D F D // cross
+U L U' L' // 1st pair
+U' R' U' R L' U L // 2nd pair
+U' D' R U' R' U u // 3rd pair
+R U R' U' R U R' // 4th pair
+F U R U' R' F' R U R' U R U2' R' // OLLCP
+M2' U' M2' U' M' U2' M2' U2' M' U' // EPLL
+"
+D2 B U D' F D L' F2 L2 D2 B2 U2 F D2 B' D2 L2 F' D2 L',5.03,"
+x2 y // inspection
+R' F' D U' R' F D2 // cross
+R U' R' U R' U' R // 1st pair
+d r' F U' R U M' // 2nd pair
+R U R' U' R U R' // 3rd pair
+y' R U' R' U R U2' R' U R U' R' // 4th pair
+R' U' R U' R' U2 R // OLL
+U R' U' R U D' R2 U R' U R U' R U' R2' D // PLL
+"
+D' F' R2 U L2 U F2 D B2 D U2 L2 B2 L U2 R2 B2 D' B R2,5.47,"
+x2 // inspection
+L F' U R' F D2 R // cross
+y U L U' L' // 1st pair
+U' R' U2 U' R y' U2' R' U R // 2nd pair
+y' R' U2 R U2' R' U R // 3rd pair
+U L' L U L' U L U' L' U L // 4th pair
+r U2' R' U' R U R' U' R U' r' // OLL(CP)
+M2' U M U2' M' U M2' // EPLL
+"
+R2 U L2 U' B2 D' B2 U F2 U2 F2 U L D2 B2 F' D U R F,5.04,"
+y' // inspection
+L' R' U L R' F D2 R2 D // cross
+R' U R // 1st pair
+y' U R U2' R' U' R U R2' // 2nd pair
+U' R U' R' U R // 3rd pair
+U' L' L U2' L' U L U' L' U L // 4th pair
+r U R' U' r' R U R U' // OLL
+U R' F' R U R' U' R' F R2 U' R' U // PLL
+"
+R L2 F2 U L2 D2 F2 U' B2 R2 U' L2 B2 L D2 R2 U2 R' B' D' R2,5.06,"
+y' // inspection
+U' D R D' R' // cross
+U R U' R' L U' L' // 1st pair
+U2 L' U' L y' L U2 L' // 2nd pair
+U' R' U' R2 U R2' U' R // 3rd pair
+F' U' F // 4th pair
+U S R U R' U' R' F R f' // OLL
+U L' U' L F L' U' L U L F' L2' U L // PLL
+"
+D' F2 D L2 D' L2 U R2 B2 U2 R B' R F' R2 D' R' U2 L' R',4.34,"
+x' y2 // inspection
+r' B R D' F D2 // cross
+L U' L2' // 1st pair
+U' L U' L' U L // 2nd pair
+R' U2' R U R' U' R2 // 3rd pair
+U' R' U R U' R' U R U' R' // 4th pair
+F U R U' R' F' // OLL
+U' R U R' U' D R2 U' R U' R' U R' U R2 D' // PLL
+"
+R' F' L2 U2 R2 F2 U2 R2 D' L2 R2 F2 B R' U R B D' B D2,5.93,"
+x // inspection
+r' R2 U R' F R U D // cross
+L' U L2 U L2' // 1st pair
+U' L U2' F' U' F U R U' R' // 2nd pair
+U2' L' U2 L U' L' U L // 3rd pair
+y U y' U' R' U R U' R' U R // 4th pair
+U' U R' U' R' F R F' R U' R' U2 R // OLLCP
+U' M2' U' M2' U' M' U2' M2' U2' M' U' // EPLL
+"
+D2 L2 B R2 B D2 F' R2 B2 F' L2 B2 L U B R U2 L B L' B2,4.78,"
+x2 // inspection
+B2' R D U' U' R' F R D' // cross
+R' U R // 1st pair
+U2' F' L U L' y' U2' R // 2nd pair
+U R' U' R // 3rd pair
+U' R U R' F R' F' R // 4th pair
+U' l' U' l L' U' L U l' U l // OLL
+R' U R' d' R' F' R2 U' R' U R' F R F U // PLL
+"
+D' L2 D2 L2 B' U2 F L2 F D2 F2 R2 U L R B' D2 U2 R B' R2,5.01,"
+y // inspection
+D2 U' R' F R U R D' // cross
+U L U L' // 1st pair
+D' U' R U' R' D // 2nd pair
+y' U R U R2' U2' R // 3rd pair
+U2 R' D' R U' R' D F R F' // 4th pair
+R U2' R2' F R F' R U2' R' // OLL
+F' U' F R2 u R' U R U' R u' R2' // PLL
+"
+B2 F2 U2 F2 U F2 D L2 B2 L2 F2 B R U L' B D L B2 D2 R2,5.41,"
+y' // inspection
+U2' R' B' L' R2 D F' D2 // cross
+U L U' L' // 1st pair
+U2' R U R2' U' R // 2nd pair
+U' R U2' R' U2 R U' R' // 3rd pair
+U L F' L' F U' L' U L // 4th pair
+R U R' U R U' B U' B' R' // OLL
+F' U' F R2 u R' U R U' R u' R2' U // PLL
+"
+L2 D R2 D L2 R2 F2 U R2 D L2 D2 L' F R U2 R2 F' D B U',4.91,"
+R' F R U' R2 D2 U r U' r' D2' // cross
+L' U' L // 1st pair
+U R' U' R y U' L' U L // 2nd pair
+y D' L' U L D // 3rd pair
+R U R' // 4th pair
+U L F' L' U' L U F U' L' // OLL
+U' R2 U' R2' D R2 U' R2' U R2 D' U R2' U' // PLL
+"
+F D L' F' U F' R F' B U' R2 L2 U R2 B2 U' L B',4.63,"
+y2 // inspection
+D L D' R B' R2' U' R // psuedo xxcross
+U2' R' U R // 3rd pair
+U' U' U' R U R2' D' r U r' D R U' R U R' D // ZBLS
+U2 U R' U R U' R' U R U R' U2 R U' R' U' R' D' R U' R' D R2 // ZBLL
+"
+D2 F2 R' U R2 D2 F L2 U L2 B2 D' L2 D B2 U' R' D2 B2,4.74,"
+x' // inspection
+D x' l2' U l u // cross
+U' R U R2' U' R // 1st pair
+U R U R' L U L' // 2nd pair
+d' U' L' U L U' L U L' // 3rd pair
+y' U' R U2' R' U R U' R' // ZBLS
+U2' U' U' R' U R U R' U' R' D' R U' R' D R2 // ZBLL
+"
+U F' L2 U' F B2 D2 F2 R' F L2 B U2 L2 U2 D2 F2 B' D2,5.81,"
+y x // inspection
+r U' R' U F R' D2 // cross
+U' R' U R // 1st pair
+d L' U U L U L' U2 L // 2nd pair
+R' U R // 3rd pair
+U R U' R' r U' R' U' R U r' // ZBLS
+U' U' R' U' R U' R' U R U' R2' D' R U R' D R U R U2' // ZBLL
+"
+R B L2 D' R2 D' R2 B2 F' L' B D L2 B2 D2 R D F,5.02,"
+x' y // inspection
+R' L F' D' L' R U R U' R' u' R U R' u' // xxcross
+U R U R' U2 R U' R' // 3rd pair
+U' L F' L' F L' U L U' L' U L // ZBLS
+U U R' U R' U' D' R U' R' U2' R U' R' D R U' R // ZBLL
+"
+R L2 U L' B L' B2 R2 D' F2 L B2 U2 R2 B2 R U F,4.97,"
+y2 // inspection
+x' F D U l2' U l // cross
+U' L' U2 L U2' L' U L2 // 1st pair
+U' L' U L U L' // 2nd pair
+U' R' U R // 3rd pair
+R U' R' U R U' R' U R' F R F' // ZBLS
+R' U2 R U R2' D' R U R' D R2 U2' // ZBLL
+"
+U L' B' D' L2 D' L2 F2 D' L2 U' F R' B' D2 F' D' R D',5.21,"
+y2 x // inspection
+U D' x' D2 U2 R' U' R2 // xcross
+y' U2 R U' R' y U R U' R' // 2nd pair
+U' L F' L' F L U L' // 3rd pair
+y' R U' R' U' R U R' // ZBLS
+U U R' U R U' R' U F' R U2' R' U2' R' F R2 U // ZBLL
+"
+F2 L' F2 L2 D2 L2 D' U2 F2 L' U2 L D R F R2 U' F2,7.64,"
+x // inspection
+R2 B2 // FB
+r U r2 R U' R' // SS
+U R' U' R // SP
+U' F R' F' R U R U' R' // CMLL
+U' U' M U' M' U M U2' M' // EOFBb
+U' M2' U' // EP
+"
+B R D2 L D R B' U F2 L2 U2 F2 D L2 D' R2 D B L',7.49,"
+z2 // inspection
+R' U' R D' B // FB(DR)
+U' r U' R' // SS
+U' M r' U' r // SP
+U R' U' R U' R U R' U R U2' f' U' f // CMLL
+M' U M U' M' U2' M U M2' // EOLRb
+U' M U2' M' // EP
+"
+R2 F2 U2 R' F2 L' R' B2 U2 F2 D2 B' L U' L2 U F L2 B2,19.34,"
+x // inspection
+U' D F' F' R2 D2 U' U' D' r2 U x2 F U F' F' U' r' F // FB
+R U2' U r U r' U r U' R'// SS
+U' U' M' M' R' U r // SP
+U F R U' R' U R U2' R' U' F' // CMLL
+M' U M U M' U' M' // EOLRb
+M' U2' M U2' M' r y z' F' z U2' U' d // EP
+"
+F2 R2 U' F2 D' U2 L2 D F' U2 R' D B U2 L' D' U2 R2 U2,9.25,"
+z' y // inspection
+U' D2 x' D' U R' U F // FB
+R' R' U R U' R U R' // SS
+U M r' U' R // SP
+F R U R' U' R U' R' U' R U R' F' // CMLL
+U M U' M' U2' M U M' U2' M2' // EOLRb
+U M' U2' M' U2' M2' // EP
+"
+B2 R D' R L' F' U' D B F2 D' F2 D R2 D2 L2 F2 L D',8.4,"
+y' // inspection
+F' D' B r U' R2 F // FB
+U r2 R' U' r U' U' M r' U' r2 // SS
+U r' U' M' r U r' // SP
+U R U R' U R U2' R' // CMLL
+M U' M' U' M U2' M // EOLRb
+U' M' U2' M U2' M2' // EP
+"
+R' U' R' U' B U R2 D F' B L2 B U2 F R2 U2 B2 R2,7.3,"
+y2 // inspection
+F U' F r B // FB
+r U R2 U' U' R' U' R2 U R' // SS
+U' R' U2' R U' R' U R // SP
+R U R' U R U r' F R' F' r // CMLL
+U' M' U2' M' // LR
+U M' U2' M2 U2' M // EP
+"
+F2 D2 L B2 L2 U2 R F2 R' D2 F' U2 L' D R' D F2 R',5.12,"
+y' // inspection
+B' D R U' R' F R y' R' U R u' // xcross
+U' R' U R // 2nd pair
+y' R U' R' D' R U R' U D // 3rd pair
+U R U' R' U R U' R' // 4th pair
+U U R' U' l' U l F' // OLL
+F' R U R' U' R' F R2 U' R' U' R U R' U R U' U' // PLL
+"
+U2 D' B U' R F2 L U' R L2 U' R2 U D2 B2 R2 D2 B2 L2 U,5.07,"
+y' x' // inspection
+r' U' l' U r' U' R E' // xcross
+R' U' R // 2nd pair
+y' d U R' U' R2 // 3rd pair
+U' R' d' L' U L2 F' L' F // 4th pair
+U' r U R' U' r' F R F' // OLL
+U' R2 U R' U R' U' R U' R2 U' D R' U R D' U // PLL
+"
+F2 R2 D2 L' D2 R' B2 U2 B2 R' D B U2 L D B' F U L R,5.1,"
+y2 x' // inspection
+U r' F U' l U L' D // xcross
+R' U' R y U R U' R' // 2nd pair
+u' L' U L D // 3rd pair
+L' U L U' U' L' U L // 4th pair
+U' R' F' r U' r' F F R // OLL
+U R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U // PLL
+"
+F2 R2 B L2 B2 D F2 U' L2 U2 L2 B2 D2 B' R' F2 L' F2 R2 D,6.76,"
+x // inspection
+U' R' F l D F' U' D // cross
+R' U' R U' R' U R // 1st pair
+y' R U' R' U R U' R' // 2nd pair
+d U R U' R' y' U U x' R U' R' U // 3rd pair
+x y' R U R' // 4th pair
+U U r r' R R2' r R' U' R U' R' U U R U' r' R // OLL
+U' R U R' U' D R2 U' R U' R' U R' U R2 D' // PLL
+"
+B2 L U2 B' F' U2 F' D2 L2 F2 D2 F' U L2 F L R2 D' U,4.03,"
+x' y // inspection
+D' L' U L U R' D' R U' D // xcross
+R U R' // 2nd pair
+d' U' R' U R d' L' U L // 3rd pair
+U' R U R' U R U R' // 4th pair
+U' r U U' r' U' r' U' R U M' U' R' U R // ELL
+"
+D F2 U' D2 B2 L' D' R' B2 R F2 R F2 R' U2 B R2 D' B2,5.26,"
+y' // inspection
+L2 B D' F2' // cross
+R U' R' L' U L // 1st pair
+y L' U' L U' R' U' R // 2nd pair
+y' U' R' U' R U U R' U R // 3rd pair
+F R' F' R // 4th pair/ZBLS
+R U2' R' U' R U' R' // OLL(CP)
+M' M' U' M U2 M' U' M2' // EPLL
+"
+L U R U2 B U2 L2 B' L D' R U' B2 U R2 D2,4.54,"
+y // inspection
+D U D R2 D U F2 y U R U R' F2 // xxxcross
+U R U' R' F' U' F // 4th pair
+U2' F U R U' R2' F' R U R U' R' // OLL
+U2' R U R' F' R U R' U' R' F R2 U' R' U2' // PLL
+"
+R F2 D2 F D F U2 L2 B2 L' F2 D2 L2 U R2 U L2 F2 D,4.89,"
+U' R2' D R F R' U' R U R U' R2' F2 R // xxcross
+y' U' R U R' U' R U R' // 3rd pair
+L' U L2 F' L' F // 4th pair
+U R' F2 r U r' F R // OLL(CP)
+U R U R' U R' U' R2 U' R' U R' U R U2' // EPLL
+"
+R' F2 L2 R' U2 R F2 R U2 F2 U' F2 U2 R B' L R F' D U',6.0,"
+y2 x // inspection
+U' D' R' x' U F' D R U2' R' F' // xcross
+y y' L U L' U L U' L' // 2nd pair
+U2' R U R' U' R U R' // 3rd pair
+y R U' R' U R U' R' U' R U R' U' R U' R' // 4th pair/SVLS
+M2' U M2' U M' U2 M' M' U2 M' // EPLL
+"
+U F' B R L2 D2 L D2 F' R2 U2 D' B2 D F2 L2 U B',6.26,"
+y' x // inspection
+D U l U y' L U' L' U R U' R // xcross
+U R' U' R // 2nd pair
+U2' R U' R' // 3rd pair
+U' U' y' R U' R' U2' F' U' F // 4th pair
+U' R U R' U R U2' R' F R U R' U' F' // OLL
+U' U R' U2' R U2' R' F R U R' U' R' F' R2 U // PLL
+"
+F2 R2 D U2 B2 D L2 U' R2 U F R' F2 U' R2 D2 R F' L' F' U',3.45,"
+z2 // inspection
+D' L R D R' U D // cross
+L' U L // 1st pair
+R' F R F' R' F R F' // 2nd pair
+y R R' R U R2' U' // 3rd pair
+F R F' U2' R U R' // 4th pair
+U2' R U R' U' R' F R F' // OLL(CP)
+M2' U2 M2' U M2' U2 M2' // EPLL
+"
+L2 F2 D' U' R2 F2 U R2 D U' L D2 R' B L' U2 L2 R D2 F',3.41,"
+x' z' // inspection
+D U r' R' U' R2 D L' D // xcross
+R U' R' U R U' R' // 2nd pair
+L U y' U R U R' U' R' F' R // 3rd/4th pairs
+U' r' U2' R U R' U // OLL
+F' r F L' U' L U L F' L2' U L U' // PLL
+"
+U B2 D L2 B2 F2 U' B2 F2 R2 F' D' R' B2 R' B' U F' L2 B U',3.39,"
+y' // inspection
+U' R U2' L D' L // cross
+U' R' U R2 // 1st pair
+U R' U L U L' // 2nd pair
+y' U R' U' R // 3rd pair
+F' U' F // 4th pair
+U' R U R' U R U2 R' // OLL
+U' D' R U R' U' D R2 U' R U' R' U R' U R2 U2' // PLL
+"
+U2 B2 F2 U F2 D2 R2 U F2 U F' L' D2 B2 R' B D L2 D2 L2 U2,4.61,"
+z2 y // inspection
+D' U R B' U' D R' U2 L U' L' U D' // xcross
+R U' R2' // 2nd pair
+U R L' U L // 3rd pair
+U' R' U2' R y U' R U R' // 4th pair
+R U2' R' U' R U' R' U' F' r U R' U' r' F R // OLL
+U' R U R' U' R' F R2 U' R' U' R U R' F' U // PLL
+"
+R2 U' R2 B2 U' L2 D F2 L2 D L' D2 B D' U' R' D2 U2 B' D R2 U',3.68,"
+z2 // inspection
+D' U R' D2 R U' L U L' U' D // xcross
+U' f R' f' // 2nd pair
+U L' U' L // 3rd pair
+U R U' R' y' U R' U' R // 4th pair
+U2' r U R' U' r' R U R U' R' // OLL
+U2' F R U' R' U' R U R' F' R U R' U' R' F R F' U // PLL
+"
+D B2 U B2 L2 D' L2 F2 U B2 F R U2 B R' D U B2 L D' R2,3.6,"
+x' // inspection
+R U' x U' R' F R D' // xcross
+U U R U' R' // 2nd pair
+U R' U' R // 3rd pair
+y' U U' R' r U r' R U2' R' F R // 4th pair/ZBLS
+R' F' r U R U' r' F U2' // ZBLL
+"
+B2 U' F2 U R2 D' B2 L2 B2 R2 F D R D L' D2 U F2 L2 R2 F2,5.03,"
+D' U' L' U D L2 D R // xxcross
+y' R' U' R U' f R f' // 3rd pair
+U' R U2 R' U' F' U F // 4th pair/ZBLS
+U F R U R' U' F' r U r' U R U' R' r U' r' U // ZBLL
+"
+U' F2 L2 U R2 D' F2 U2 F2 L' D' U2 L2 F L B2 D2 R' F2 U2,5.6,"
+z2 // inspection
+D R2' U' R U R' D d r U' r' // xcross
+U2 R U' R' U R' U' R2 // 2nd pair
+U R' L' U L // 3rd pair
+U' R' F R F' U F' U' F // 4th pair/ZBLS
+U' U2 r U r' R U R' U' R U R' U' r U' r' F R U R' U' F' U' // ZBLL
+"
+U' R2 U B2 U R2 D' B2 R2 U' R' F' D L' R F R' B2 U B F',4.9,"
+x' z2 // inspection
+U2 R' D' r U' D' L U L R U' R' D' // xcross
+y R U' R' // 2nd pair
+y' U' y' R' F R F' R' U' R // 3rd pair
+U R U' R' U R' F R F' // 4th pair/ZBLS
+U' R2' U' R U R U' R' U' R U' R' U R' U R2 U' // ZBLL
+"
+L2 B2 D' B2 F2 D' B2 D' L2 B2 L' U2 R D2 R' U F R F2 D R,4.39,"
+z2 // inspection
+R U' F' U D R2' r U' r' // xcross
+U2 R U2' R' U2 R U' R' // 2nd pair
+y' R U' R' U' R U R' // 3rd pair
+d R' F R F' R U' R' // 4th pair/ZBLS
+R U' R2' D' R U' R' D R U2 R U' R' U' R U R' // ZBLL
+"
+D B2 U B2 L2 D' L2 F2 U B2 F R U2 B R' D U B2 L D' R2,3.74,"
+R B' U' R' F R D' // xcross
+U2 R U' R' // 2nd pair
+U R' U' R // 3rd pair
+y' R' r U R' R r' R U2' R' F R // 4th pair/ZBLS
+R' F' r U R U' r' F U2' // ZBLL
+"
+D B2 U B2 L2 D' L2 F2 U B2 F R U2 B R' D U B2 L D' R2,3.8,"
+x // inspection
+R D' x' U' R' F R D' // xcross
+U2 R U' R' // 2nd pair
+U R' U' R // 3rd pair
+y' U' U M' U R r' U2' R' F R // 4th pair/ZBLS
+R' F' r U R U' r' F U2' // ZBLL
+"
+B2 U' F2 U R2 D' B2 L2 B2 R2 F D R D L' D2 U F2 L2 R2 F2,3.39,"
+F2 L' U L' D R // xcross
+U2' F U R' F' // 2nd pair
+R U R U R' // 3rd pair
+y U' R U2' R' F' L' U' L F // 4th pair/ZBLS
+U F' U' L' U2 L U F R U' R' U' // ZBLL
+"
+U' F2 L2 U R2 D' F2 U2 F2 L' D' U2 L2 F L B2 D2 R' F2 U2,5.37,"
+x2 // inspection
+D L2 R' U2' F R U' D // xcross
+R U2' R' y U' L U2 L2' // 2nd pair
+U y' F U' R U R' U R U R' // 3rd pair
+y U' R U' R' U R U2' R2' F R F' // 4th pair/ZBLS
+R' U2' R U2 R' F R U R' U' R' F' R2 U // PLL
+"
+U' R2 U B2 U R2 D' B2 R2 U' R' F' D L' R F R' B2 U B F',4.86,"
+x2 // inspection
+r' D' r D' R2' F2 // cross
+U' L F' L' F L U L2' // 1st pair
+U2 L R' U R // 2nd pair
+U' L' U' L d R' U2' R // 3rd pair
+U F' L' U' L F // 4th pair/ZBLS
+U2' R2' U' R U R U' R U D' R U' R' D U // ZBLL
+"
+L2 B2 D' B2 F2 D' B2 D' L2 B2 L' U2 R D2 R' U F R F2 D R,4.47,"
+z2 // inspection
+R D R2' D R U D' // cross
+R U R' U R U' R' // 1st pair
+y' L' U' L y U' L U L' // 2nd pair
+U F U F' // 3rd pair
+y U' R' F R F' R' U2' R2 U R2' U R // 4th pair/ZBLS
+U R' U' R U' R' U2 R U' R' U2' R U R' U R U2' // ZBLL
+"
+B2 U' F2 U R2 D' B2 L2 B2 R2 F D R D L' D2 U F2 L2 R2 F2,3.32,"
+y2 // inspection
+R2' U' D' R U D2 L // xxcross
+U2 y R U' R' U R U R' // 3rd pair
+y U' U' R' F R F' R U' R' // 4th pair
+U2' S R U R' U' R' F R f' // OLL(CP)
+"
+U F2 U' B2 D2 F2 U' B2 L2 U2 F L2 F' L B F U2 F2 L' U' F U',4.43,"
+x' z // inspection
+U' r R' D R' U' F' R U' R U R' D // xxcross
+L' U2 L U2' L' U L // 3rd pair
+U F' U' F // 4th pair
+U' R U' R2' D' r U r' D R2 U R' // OLL(CP)
+U R' U R' U' R3 U' R' U R U R2' U // EPLL
+"
+D B2 R2 D2 B2 D' B2 D' F2 U2 R B L2 U B2 F L R D B2 U,3.94,"
+z2 // inspection
+B R' D R' U R' D R' r U' r' // xxcross
+D U' R U' R' U D' // 3rd pair
+U R U' R' U' R U' R2' F R F' // 4th pair
+U2 R' U2' R U R' U R U2' r U R' U' r' F R F' U' // ZBLL
+"
+U L2 D' F2 D2 U' B2 F2 U' R2 B' U' F R U' L2 R' U' B' L,3.84,"
+y' // inspection
+R' F D' U' R F2 R // pseudo xxcross
+L' U2 y' R U R' U' R U R' U R' F2 R // 3rd pair/finish cross
+U2' L' U2 L U L' U' L // 4th pair
+U' U F R U R' U' R U R' U' F' R U R' U' R' F R F' U2 // ZBLL
+"
+D F2 U2 L2 D F2 R2 F2 U2 R2 B F' D' B L2 U2 F' D' L' D' F',4.86,"
+x // inspection
+L' D U U l D' L' U2 L U2' L' U L D' R2' // xxcross
+y y' U' R' F R F' R' U' R // 3rd pair
+U' F R' F' R U' R U' R' U R U' R' // 4th pair
+U F R U R' U' F' // OLL
+D' R2 U R' U R' U' R U' R2 D U' R' U R // PLL
+"
+U' B2 R2 D L2 U' B2 L2 U' B2 L B U2 L' R D2 B U F2 L' F',5.36,"
+x2 // inspection
+L U' D R' F R D y' R2' F2 // xcross
+y' U R' F R F' U R U' R' // 2nd pair
+y' R U R' U U R U' R' // 3rd pair
+U y' L' U' L U L' U' L // 4th pair
+U2' F R U R' U' F' // OLL
+U x L U' L D2' L' U L D2 L2' x' U' // PLL
+"
+D B2 U B2 L2 D' L2 F2 U B2 F R U2 B R' D U B2 L D' R2,2.8,"
+x2 // inspection
+l D' x' U' R' F R U2' D' // xcross
+R U' R' // 2nd pair
+U R' U' R // 3rd pair
+y' r R' U R r' U2' R' F R // 4th pair/ZBLS
+R' F' r U R U' r' F U2' // ZBLL
+"
+B2 U' F2 U R2 D' B2 L2 B2 R2 F D R D L' D2 U F2 L2 R2 F2,3.74,"
+x2 // inspection
+r2' D' U' L U D2 R // xxcross
+F' U' F U' R U R' // 3rd pair
+U' U' L' U' L F' U' L' U L F // 4th pair/ZBLS
+U' R' U2' R U R2' D' R U' R' D R U2 R U' // ZBLL
+"
+U' F2 L2 U R2 D' F2 U2 F2 L' D' U2 L2 F L B2 D2 R' F2 U2,3.61,"
+U r2' R' U2' F R // pseudo xcross
+y' U2 R U R2' // 2nd pair
+U R U' R' U R D // 3rd pair/fix cross
+R' D' R U' R' D R U R U' R' // 4th pair/ZBLS
+R U2' R' U' R' D' R U' R' D R2 U' R' U R U' R' U' // ZBLL
+"
+U' R2 U B2 U R2 D' B2 R2 U' R' F' D L' R F R' B2 U B F',4.33,"
+y2 // inspection
+F U2' R' y' U R' U' R F R // pseudo xcross
+U' R U' R' L' U L // 2nd pair
+U' R U2' R' U L U F' L' // 3rd pair/finish cross
+U R U2' R' U R U R' U2' R' F R F' // 4th pair/ZBLS
+L' R U R' U' L U2 R U' R' U R U2' R' U // ZBLL
+"
+L2 B2 D' B2 F2 D' B2 D' L2 B2 L' U2 R D2 R' U F R F2 D R,3.79,"
+x' z2 // inspection
+r' R D R2' D R // pseudo cross
+U L F' L' F // 1st pair
+U R U' R' // 2nd pair
+U R' U R y' L U2 L' U D' // 3rd pair/fix cross
+L' U2 L U' F R U R' F' // 4th pair/ZBLS
+U' R U2' R2' U' R2 U' R' U R' U' R U R' U R // ZBLL
+"
+R2 B2 D2 B2 D' B2 L2 D R2 U2 R' F' U2 R' B2 D' L U2 R' U2,5.28,"
+y' // inspection
+U2' F F R2 D L' L D // cross
+L' U L2 U' L' // 1st pair
+R U R' D' L' U L D // 2nd pair
+y U' R U R' d R' U' // 3rd pair
+F R F' R U' R' // 4th pair
+R U R' U R U2' R' // OLL
+U R2 U R' U R' U' R U' R2 D U' R' U R U' D' // PLL
+"
+R2 D' F2 D R2 L F' U B2 D R2 L2 B2 U2 D' F' U' L D2,6.13,"
+y x' // inspection
+D' r R' U R' F R D' // cross
+R' F R F' R' U' R // 1st pair
+D' L U' L' D // 2nd pair
+U2 L' U' L // 3rd pair
+U R' F R F' R U' R' // 4th pair
+U2' R' F R2 B' R2' F' R2 B R' // OLL(CP)
+U' R' U R' U' R3 U' R' U R U R2' U2' // EPLL
+"
+U' L F' B' R2 U R2 F' L U2 L U2 B2 D2 F2 R' F2 B2 U,5.75,"
+x2 // inspection
+D F R2 D2 R' U' D' // cross
+R U' R' U R' U' R // 1st pair
+U2 L' U L U' L' U' L // 2nd pair
+U2 R' U2' R2 U R2' U R // 3rd pair
+y' y' R U' R' U R U' R2' F R F' // 4th pair
+U2' F U F' R' F R U' R' F' R // OLL
+U' x R2' F R F' R U2' r' U r U2' // PLL
+"
+U' D2 L2 F2 L R2 B2 R' B2 R' B2 U L B' U2 L2 U2 R',5.68,"
+y2 // inspection
+D' L U2' R2' D' R D' // cross
+U2' R U R' // 1st pair
+U' L' U L U' L' U' L // 2nd pair
+y R U' R2' U' // 3rd pair
+D' R U' R' D F R F' // 4th pair
+U R U' R2' D' R U2 R' D U' U' R2 U R2' U R2 // COLL
+U R' U R' U' R2 U' R' U R' U R U' // EPLL
+"
+L B' D L R D2 L2 D2 B2 F2 R2 B L' R2 U F2 L2 F',6.7,"
+x2 y // inspection
+R U' F R D' R2' R R' D' R // cross
+U r' U' r M U M' // 1st pair
+U' U L' U' L U y' U L' U' L // 2nd pair
+U R U R2' U' R // 3rd pair
+F' U' F R' F R F' // 4th pair
+U' F' U' L' U L F // OLL(CP)
+U2' R U R' U R' U' R2 U' R' U R' U R // EPLL
+"
+R' F2 D2 F' D2 R2 F' D2 F L2 F L2 U' R2 D2 R B D L U',2.89,"
+x' // inspection
+D B' D2 R D2' R U2' R' y' R // xxcross
+y' U' U' R' U' R U' R' U R // 3rd pair
+U' R' F R F' // 4th pair
+U // AUF
+"
+F2 U2 F2 D U2 R2 U L2 B2 D' R2 F2 L U2 R D' L2 R B' L D' F',6.83,"
+y' // inspection
+R' U' z' F R' U' R2 // xcross
+z y R U R' U' R U R' // 2nd pair
+y R' U R2 U' R' // 3rd pair
+y U' U' R U R' U R U' R' // 4th pair
+R U' U' R' U' R U' R' // OLL(CP)
+"
+R2 U2 F' D R2 D R F L2 F2 L U2 D2 L' F2 L' F2 L' B2 D2 U',3.64,"
+z' y' // inspection
+l U L2' U R U R F U' F' U D // xxcross
+R U R2' U2' R2 // 3rd pair
+U R2' F R F' // 4th pair
+r' U r2 U' r2' U' r2 U r' // OLL(CP)
+U R U R' U R' U' R2 U' R' U R' U R U2 // EPLL
+"
+U' F2 L' B' L D' F2 D2 L' F U2 L2 U' R2 U2 F2 L2 B2 R2 U2 B2,4.57,"
+z2 // inspection
+R' D' R2' F R U' R2' D2 R R // xcross
+y' R U' R' // 2nd pair
+U L' U L R' U2' R // 3rd pair
+U' F U F' U' L' U L // 4th pair
+U2' R U R' U' R' F R F' R U R' U' M' U R U' r' // OLL
+U U x' R U' R' D R U R' D' R U R' D R U' R' D' // PLL
+"
+F U' L' B R2 B' D' L' U' B2 U R2 U R2 U2 R2 F2 D' R2 L2 B,4.11,"
+x' // inspection
+R2' U' r U' L U F' U2 L U L' U r U' r' // xxcross
+R' U2' R U R' U' R2 // 3rd pair
+U' R2' F R F' U R U' R' // 4th pair
+U' r U R' U R U2' r' // OLL
+U' R2' F2 R U2 R U2' R' F R U R' U' R' F R2 U2' // PLL
+"
+B' R D2 L F U L F' B2 R2 L2 D2 F' L2 F D2 L2 D2 R' F D',6.45,"
+y2 // inspection
+U' F2 R D U D F R D // cross
+U' R U R' L U' L' U L' U' L // 1st pair
+y U U' L' U L U R' U' R // 2nd pair
+L' U L U L' U L U2' u' U u U' L' U2 L // 3rd pair
+U R U R' // 4th pair
+U' R R' R U R' U' M' U R U' r' U l' U' L U l F' L' F // OLL(CP)
+U R2' U R U R' U' R3 U' R' U R' // EPLL
+"
+U L' D' R B L' D' R2 F' U2 L2 B' R2 U2 F' U2 R2 F D2 U F2,5.58,"
+R B2 U' D R' F R U2 R' U R U' D R' U R U' D // xxcross
+L' U L // 3rd pair
+R U2' R' U F' U' F // 4th pair
+U2' R' F R F' R' F R F' R U R' U' R U R' // OLL(CP)
+M' U M2' M' U M M' M M' U' M U M2' U M' U2 M2' U' // EPLL
+"
+R' B2 F2 L D2 R U2 R' B2 R' B2 R' B U2 B2 F' D' U' B U2,3.85,"
+z' y' // inspection
+r D R2' U B' U2' R' F R // xcross
+U' D L' U L U D' // 2nd pair
+L' U L2 F' L' // 3rd pair
+U' L F L' U' L' U L // 4th pair
+U2 U' R U R' U' M' U R U' r' // OLL
+U L' U' L F L' U' L U L F' L2' U L U // PLL
+"
+L U2 B' R B' D F' D2 L' F2 R2 B2 D2 B' R2 F U2 F U2 D2 F,3.9,"
+B2 U' L' U F R U D' L D // xxcross
+L' U' L2 U L' // 3rd pair
+U L F' L' F U' L' U' L // 4th pair
+R' U' R' F R F' R U' R' U2 R // OLL
+U U' L' U' L F L' U' L U L F' L2' U L U // PLL
+"
+B' D2 L U' R' L2 F U2 R F2 L2 B' D2 F2 B L2 F2 L2 U2 L2 U2,4.92,"
+z2 y // inspection
+R U' r U' D r' R' U R D U F' // xcross
+U R U2' R2' // 2nd pair
+U' R R' U' R // 3rd pair
+y' R U' R' U' R U R' // 4th pair
+U2 L' U' L U L F' L' F // CLL
+M' U M U2 E u U' M' U M // ELL
+"
+F2 D2 B' L' U' L' F' L2 F2 D' L2 B2 U F2 L2 U2 R2 D' B' L2,4.18,"
+z' y // inspection
+r B U' B R' F U' R' F R // xcross
+L' U' L // 2nd pair
+U' R U R2' U2' R // 3rd pair
+y U2' L' U2 L U2' L' U L2 // 4th pair
+x U2' R' U' R U' r' // OLL
+U R2' F2 R U2 R U2' R' F R U R' U' R' F R2 // PLL
+"
+D2 L2 F2 U2 L2 F2 R2 F U2 B U2 R2 L B R' B2 R2 B' R U L2,4.8,"
+x y2 // inspection
+F' U R r' U2' L' D' R U' R U2 R' U' R D // xxcross
+y' U R U2' R2' F R F' // 3rd pair
+y U' R U R' y U2' L' U2 L // 4th pair
+U2 F' r U R' U' r' F R // OLL
+D' U R U R' U' D R2 U' R U' R' U R' U R2 // PLL
+"
+B' R2 L2 D R' F U B R2 D2 B2 L U2 R' B2 R' B2 R F2 D,4.62,"
+x z' // inspection
+r F' R' U r' U r // cross
+R U' R' U' L U L2' // 1st pair
+U L U R' U R // 2nd pair
+U' R U R' y' U R' U' R // 3rd pair
+F R' F' R2 U' R' U R' F R F' // 4th pair
+U' U' F R U R' U' R U R' U' F' // OLL
+U D' R U R' U' D R2 U' R U' R' U R' U R2' U2' // PLL
+"
+B' R D2 L F U L F' B2 R2 L2 D2 F' L2 F D2 L2 D2 R' F D',4.15,"
+x // inspection
+r B R2' F D R U' R' D // cross
+U' R' U' R // 1st pair
+L U L' y' U' L' U L // 2nd pair
+D' U' R U' R' u // 3rd pair
+U2' R U R' U R U' R' // 4th pair
+F' r U R' U' r' F R // OLL
+U2' R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U // PLL
+"
+B L2 F2 D' R2 L F R' B R2 D F2 U F2 U' R2 F2 B2 U2 F2 D',4.63,"
+x2 // inspection
+l D' U' L l' u' L U L' R2' // xcross
+U' R U' R' U R // 2nd pair
+U L' U' L U' L' U L // 3rd pair
+F R U R' U' F' R U' R' // 4th pair/ZBLS
+R' U2' R2 D R' U R D' R2' U R U2' // ZBLL
+"
+L' D R' U L2 D' B' U R2 F2 D' R2 U' R2 L2 D' F2 L2 U R' B',4.92,"
+x // inspection
+R U' R' D r D' L U' R' U' R L U L' D // xxcross
+y' U' R' U R U' R' U R2 // 3rd pair
+U' R' U R U R' U2' R' F R F' // 4th pair/ZBLS
+F R U R' U' R U R' U' F' R U R' U' R' F R F' U // ZBLL
+"
+F2 U R B2 R' D' F2 R F L' B2 U' R2 F2 U' D' L2 U R2 L2 D',4.25,"
+y2 // inspection
+R B L2 D // cross
+U R U' R' // 1st pair
+y' U' L U L2' // 2nd pair
+U' L U' L' U L // 3rd pair
+F' U' L' U L U' F // 4th pair/ZBLS
+U R2 D R' U2 R D' R2' U' R2 D R' U' R D' R2' U2' // ZBLL
+"
+F D' B U' L D B L F2 R D2 F L2 D2 B' D2 F2 R2 F2 R2 F',4.94,"
+x y2 // inspection
+r D R' D2 F // cross
+U R U' R' U2 R U2' R' // 1st pair
+y' L U' L' // 2nd pair
+U' L' U L // 3rd pair
+U F' L' U' L U L' U' L U2 F // 4th pair/ZBLS
+U R' U2 R' D' R U2 R' D R U2' R U R' U R U2' // ZBLL
+"
+D F L' F B D' L F L F2 U F2 B2 R2 U2 F2 B2 U' L2 D R2,4.65,"
+x' z' // inspection
+R2' U' r R' F D R' D R' u' R' // xxcross
+U R U' R2' U R // 3rd pair
+F R U R' U' F' R U2' R2' F R F' // 4th pair/ZBLS
+U S' r' U' U' R U R' U r U2' S // ZBLL
+"
+R L' D B L' D' B' D' F' U' B2 L2 U F2 R2 D' B2 D2 B2 L2 D2,4.13,"
+x' z' // inspection
+l2 U l' U' F' L2 // xcross
+U R U' R' U R U' R' // 2nd pair
+L' U2 L // 3rd pair
+y' U L' U L U' L' U L // 4th pair/ZBLS
+U' R' U2' R F U' R' U R U F' R' U R U' // ZBLL
+"
+U R2 U' F2 L2 U' R2 U L2 D L2 U B U' R D' L B U L F',4.12,"
+z y' // inspection
+D' R' U' D r // pseudo cross
+y U' R' U R // 1st pair
+U' R' F R F' R U' R' // 2nd pair
+U' L' U L u' // 3rd pair/fix cross
+y' U R U' R' U R U R' // 4th pair/ZBLS
+U R' U R U R' U2' R U' D' R U' R' U2 R U' R' D U // ZBLL
+"
+R2 D2 B' D' F B R' U L F2 U R2 U' D' F2 U R2 D F2 L2 F2,5.74,"
+z2 y // inspection
+r U' r2' U r D' F' u' F U' r U' r' // xxcross
+R U R' U' R U' R' d U R' U' R // 3rd pair
+L' U L2 l' U l L' U2' l' U l // 4th pair/ZBLS
+R' D' R U2 R' r R' R r' D R2 U' R' U2' R U R' U R U R' U' // ZBLL
+"
+B D2 L' D2 R2 D2 B2 D2 B2 R B2 L D2 F' D2 F' U L2 B R,3.98,"
+y2 // inspection
+R2' U D' L D' R' F // xxcross
+L' U L U' L U L' // 3rd pair
+U' F' L F L2' U' L // 4th pair/ZBLS
+U R' U2 R U2' R2' F' R U R U' R' F R U' R' U2 R U2' // ZBLL
+"
+U2 L2 U F2 U2 F' U' R' F2 D L2 F2 D' B2 L2 B2 U L2 D L,6.76,"
+x' // inspection
+D D x' D F R' D R' D // xcross
+U R U2' R' U R U' R' // 2nd pair
+y' U' R U R' // 3rd pair
+y' y' U' R U R' R' F R F' // 4th pair/ZBLS
+U2' U' R' U' R U' R R D' R U R' D R R U' R' U2' R U' // ZBLL
+"
+L D F2 L2 D2 R2 F2 R2 F2 U R2 U' R B' F2 L2 U B2 L' R,4.41,"
+x // inspection
+r' U' R2 F2' D2 // xcross
+U2 R U' R' U L' U' L // 2nd pair
+U R U' R' d' L' U L // 3rd pair
+U2' R' U R // 4th pair/ZBLS
+R' F' U' F U' R U S' R' U R S U // ZBLL
+"
+B2 D' L2 D' U2 R2 U2 L2 B2 R2 F2 L' B' F2 R' D' L' R2 F' U R2,5.32,"
+x z // inspection
+D' U2' r' U r U' r' D' R' F R // cross
+D U L U L' D' // 1st pair
+U2 R' U R U' R' U R // 2nd pair
+y' U2' R' U R // 3rd pair
+U' R U' R' U2 R U' R2' F R F' // 4th pair/ZBLS
+U2' R' F2 R U' R2' F2 R U R U R2' F2 R2 U // ZBLL
+"
+L2 U D' F R2 L' D F' U2 B2 L2 U D L2 U' R2 U F2 U2 L,4.67,"
+z' // inspection
+D' U2 B2' L U' R' F R // xcross
+D U L' U' L U' F U F' // 2nd/3rd pairs
+U2' R' F R F' U2 R U R' D' // 4th pair/ZBLS
+R' U2' R2 U R2' U R U' R U R' U' R U' R' U2 // ZBLL
+"
+L D R2 D' F2 R2 U2 R2 D L2 B2 U' R U' B' F D' R' U R' D',4.37,"
+y // inspection
+r' R' F U R2 L' U2 L' // xcross
+R U' R2' U' R // 2nd pair
+y' D R' U R D' // 3rd pair
+R U' R2' F R F' // 4th pair/ZBLS
+U' R U2' R' U' R U' R' U R U R' U R U2' R' U2 // ZBLL
+"
+D2 U' F2 R2 D' R2 D R2 B2 L2 U' R F' D R U' L2 F' D R' B2,4.6,"
+x // inspection
+D R' D L R3 // cross
+U' R' U' R U' R' U R' U' R // 1st pair
+U' L U2 L' // 2nd pair
+d R' U2' R U R' U' R // 3rd pair
+U F' U' F U' R U R' // 4th pair/ZBLS
+R U' L' U R' U L U L' U L // ZBLL
+"
+U B2 D L2 F2 D2 L2 B2 D' B' U' L2 F' L U2 R U F U,4.66,"
+x2 y // inspection
+U D' F R D r U' r' // cross
+U R U R' U R U' R' // 1st pair
+U R' U' R U R' U' R // 2nd pair
+L' U' L d R U' R' // 3rd pair
+y' U' F R' F' R y F R U R' F' // 4th pair/ZBLS
+R U2 R D r' U2 r D' R2' U2' // ZBLL
+"
+U2 L2 U' R2 D' R2 F2 R2 U2 B' U' L B U' L R2 U2 B' R2 D2,5.28,"
+z2 y // inspection
+F' R2' D B U' L // xcross
+U' R' U2' R U R' U' R // 2nd pair
+U d R' U2' R2 U R2' U R // 3rd pair
+U' F U R U' R' U R U R' U' F' // 4th pair/ZBLS
+U' f R f' U R' U R U' R2' F R F' R U2' // ZBLL
+"
+L2 U2 B2 L2 F2 L2 D' L2 U2 L2 R' F2 U2 B' D' R' F L R2 U2 R',4.68,"
+x2 y // inspection
+R' D F L U' R' // cross
+U2 R' U' R // 1st pair
+U2 R U' R' U R U R' // 2nd pair
+y' U R' F R F' U' y' R' U' R // 3rd pair
+U' R U R' U' F' U F // 4th pair/ZBLS
+R U' R2' D' r U2 r' D R2 U R' U' // ZBLL
+"
+L2 B2 R2 D' B2 D F2 D B2 D B U' F R' D' L' B2 F2 L F' U2,6.07,"
+z2 y // inspection
+R' U' F2 D y' R' F R2 // cross
+U' R' L U2 L' // 1st pair
+R U' R' U L' U' L // 2nd pair
+R U' R' y R U' R' // 3rd pair
+U2 y' U2' R' F R F' U S' R U' R' S // 4th pair/ZBLS
+R U2' R' U' R U' r' U U' r R' U R' U2' R U R' U R U // ZBLL
+"
+U' F2 R2 F2 D' B2 D L2 U' L' F U2 L R D' U L B2 F D2 U2,4.44,"
+y // inspection
+L F' L2' U L D' U r U' r' // xcross
+y R U R2' U' R // 2nd pair
+d U' R U' R' U R U R' // 3rd pair
+y U F R' F' R // 4th pair/ZBLS
+U2' L' U2 L U L' U L R U2' R' U' R U' R' U' // ZBLL
+"
+U2 L' F' R U' F2 L D L2 F' B R2 F' U2 R2 F' U2 F U',4.42,"
+y' // inspection
+U' R2 F' U L' D U' R' F R // xcross
+y' R U2' R2' U' R2 // 2nd pair
+U' R' d R' U' R U L' U' L // 3rd pair
+y U R U' R' // 4th pair
+U r U R' U' r' F R F' // OLL
+U R U R' U' D R2 U' R U' R' U R' U R2 D' U2' // PLL
+"
+U' R' U L B2 U2 L D L2 B2 D2 L2 B L2 B2 L2 D2 F R2 F,5.93,"
+z2 // inspection
+R' F' D R' D2 R // cross
+U' R' U R U' R' U' R // 1st pair
+U L U L' U L U' L' // 2nd pair
+U2 y' R U' R' y U2' R U R' U' F' U F // 3rd pair
+U' L' U L y' R' F R F' // 4th pair
+U2 R U2' R2' U' R2 U' R2' U2' R // OLL
+U' F' U' F R2 u R' U R U' R u' R2' U // PLL
+"
+L D F2 B D R L' B' U D2 B U2 D2 B U2 B' U2 R2 L2 B2,4.92,"
+y // inspection
+B2' D' R' D R' U R r U' r' // xcross
+y' R U' R2' U R // 2nd pair
+U L' U U L U L' U' L // 3rd pair
+U2 U R U R' U R U' R' // 4th pair
+U' L' U' L U' L' U U L // OLL
+U R U R' F' R U R' U' R' F R2 U' R' U' // PLL
+"
+R2 U2 F2 U L2 U' L2 F2 U2 F2 U2 R B U2 L' R2 D2 B2 D R,4.44,"
+z2 // inspection
+R D R F U' D // cross
+R U' R' U R' U' R // 1st pair
+U' R U' R' U2 R U' R' // 2nd pair
+y' y' U R U' R' U' R U' R' U R U' R' // 3rd pair
+U' R' U' R U' R' U R // 4th pair
+U r U2' R' U' R U' r' // OLL
+R U R' U' R' F R2 U' R' U' R U R' F' U // PLL
+"
+U' D2 B' R2 B' D2 R2 B F2 D2 F' L2 F R F2 L2 D' B D R U,4.26,"
+z2 y // inspection
+D' R' D2 U' R' F D' // cross
+U y' L' U L // 1st pair
+U R U' R2' U R // 2nd pair
+y' d U2' U' R' D' R U' R' D R // 3rd pair
+U' L U L' y' U L' U' L // 4th pair
+U R U R' U' R' F R F' U' // 1LLL
+"
+U2 F B2 R2 U2 B2 R2 D' B2 D' L2 R2 U R' F' R2 D' L U2 B R2,4.64,"
+z' y' // inspection
+D U' r' R U D' R' D' // cross
+F U F' // 1st pair
+y R U' R' U2 L' U' L // 2nd pair
+R U R2' U' R r' U' R U M' // 3rd pair
+U R U' R' U U R U' R' // 4th pair
+U2 R' U' R' F R F' U R // OLL
+U x R' U R' D2 R U' R' D2 R2 // PLL
+"
+R B L' U B2 L2 U' L R2 D2 F2 R2 D B2 L2 B2 U' L2 F,4.82,"
+x' y2 // inspection
+D' r' B2' R2 U' R' F R // cross
+U R U' R' U' L U L' // 1st pair
+U2 R U' R' U R' U' R // 2nd pair
+y' R U' R2' U' R2 // 3rd pair
+U' R' U' F' U F // 4th pair
+R U R' U R U' R' U' R' F R F' // OLL
+R' U R U' R' F' U' F R U R' F R' F' R U' R // PLL
+"
+U2 R2 U2 R2 B2 L D2 B2 D B2 L U' R2 U2 F' L2 D B' U2,3.96,"
+x z2 // inspection
+U' B D2 r' D // cross
+R U R' U R' U R // 1st pair
+U' R U R' L U' L' // 2nd pair
+R U' R' U' R U R' U2 R U' R' // 3rd pair
+L' U' L y' U R U' R' // 4th pair
+U' l' U' L U' L' U2 // OLL(CP)
+x' U R' U' R3 U' R' U R U R2' U' // EPLL
+"
+L F L2 B2 U2 F2 D2 U' B' F' L' F R' F2 D' R' U F2,4.91,"
+x z // inspection
+D r' U' F' U R2' D2 R U' D // cross
+R U' R' // 1st pair
+y R U' R' U R' U' // 2nd pair
+F R F' U R U' R' // 3rd pair
+y' L' U L U' L' U L // 4th pair
+U2' R U R' U R' F R F' R U2' R' // OLL
+U' R U R' U R U R' F' R U R' U' R' F R2 U' R' U U R U' R' U2 // PLL
+"
+F2 D2 L2 U B2 D L2 U' F2 R B2 D' L D2 R2 F D B2 R',4.02,"
+x2 y // inspection
+R' U' R' F D R U' R2' F R U' L U L' U' L U L' D // xxcross
+U2 R U' R' L U' L' // 3rd pair
+R U R' U' R U R' // 4th pair
+U' F R' F' R U R U' R' // OLL
+U' R2' F2 R U2 R U2' R' F R U R' U' R' F R2 // PLL
+"
+F2 D2 B2 R U2 F2 R2 B2 F' L B' D2 L' R U R' B R F',4.18,"
+x' z' // inspection
+D r R' U R' U' F D2 // cross
+L U2 L' // 1st pair
+U' R' U R2 // 2nd pair
+U' R' L' U L // 3rd pair
+y U L' U' L L F' L' F // 4th pair
+U' S R U R' U' R' F R f' // OLL
+R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R U2' // PLL
+"
+F L' U R F' B D2 B' R2 L2 U' D R2 U D2 F2 R' D' L',4.89,"
+y' // inspection
+L' B D F' R' D2 // cross
+L' U L R' U R // 1st pair
+U' L' U L U' L U L' // 2nd pair
+U F' L F L' // 3rd pair
+U R U' U' R' y' U R D r' U' r D' R2' U' R // 4th pair
+F' r U R' U' r' F R // OLL
+x' R U' R' D R U R' D' R U R' D R U' R' D' // PLL
+"
